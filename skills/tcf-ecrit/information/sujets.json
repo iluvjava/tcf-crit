@@ -1,0 +1,2791 @@
+{
+ "meta": {
+  "source": "french-tcf.com, rubrique Expression écrite, classement par catégorie (compte de l'utilisateur)",
+  "extrait_le": "2026-12-16",
+  "contenu": "Sujets rapportés par des candidats au TCF. Usage personnel d'entraînement.",
+  "champs": {
+   "frequence": "nombre de fois où le sujet a été rapporté",
+   "structure": "type de message selon la source (tâches 1 et 2)",
+   "documents": "les deux opinions de la tâche 3"
+  },
+  "limites_mots": {
+   "1": [
+    60,
+    120
+   ],
+   "2": [
+    120,
+    150
+   ],
+   "3": [
+    120,
+    180
+   ]
+  },
+  "total": 257
+ },
+ "sujets": [
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 262,
+   "frequence": 29,
+   "titre": "Proposer un week-end entre amis",
+   "structure": "inviter",
+   "consigne": "Vous voulez partir en week-end avec vos amis le mois prochain. Vous leur écrivez un message pour décrire votre projet (lieu, transport, activités, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 268,
+   "frequence": 16,
+   "titre": "Inviter un ami à passer ses vacances dans votre ville",
+   "structure": "inviter",
+   "consigne": "Rédigez un message pour inviter votre ami(e) à passer ses vacances dans votre ville en précisant les lieux et les endroits à visiter."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 290,
+   "frequence": 13,
+   "titre": "Proposer des sites à visiter dans votre région",
+   "structure": "inviter",
+   "consigne": "Votre ami(e) veut découvrir la région dans laquelle vous habitez. Écrivez-lui un message pour lui proposer des sites à visiter."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 278,
+   "frequence": 11,
+   "titre": "Décrire un hôtel trouvé pour un ami",
+   "structure": "repondre",
+   "consigne": "“Bonjour, ça y est, j’ai obtenu mon visa pour le Canada. Je vais arriver le 3 mars. Est-ce que tu pourras m’aider à trouver un hôtel pour la première semaine ? Merci d’avance pour ton aide.” Matthias. Vous avez trouvé un hôtel pour Matthias. Vous lui écrivez un courriel. Dans ce message vous décrivez l’hôtel et vous lui donnez toutes les informations utiles (situation, tarif…)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 300,
+   "frequence": 9,
+   "titre": "Décrire un hôtel et proposer de le réserver",
+   "structure": "inviter",
+   "consigne": "Vous partez en vacances avec des amis. Vous avez trouvé un hôtel. Vous écrivez un message à vos amis pour décrire cet hôtel (localisation, prix, équipements, etc.). Vous leur proposez de réserver cet hôtel."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 329,
+   "frequence": 9,
+   "titre": "Décrire le programme de vos vacances",
+   "structure": "raconter",
+   "consigne": "Écrivez un message à votre ami(e) pour lui décrire le programme de vos prochaines vacances (lieu, date, activités, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 263,
+   "frequence": 7,
+   "titre": "Présenter son pays et sa culture",
+   "structure": "repondre",
+   "consigne": "« Salut, Je suis vraiment intéressé à l’idée de voyager et de découvrir un autre pays. Peux-tu me parler un peu de ton pays et de sa culture ? Marc. »Écrivez un message à votre ami Marc, qui veut voyager et découvrir un autre pays, pour lui parler de votre pays et de sa culture (lieux, sites touristiques, monuments, etc.). »"
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 283,
+   "frequence": 6,
+   "titre": "Annoncer un voyage offert en cadeau",
+   "structure": "raconter",
+   "consigne": "L’anniversaire de votre ami approche à grands pas et vous avez décidé de lui offrir un voyage comme cadeau. Rédigez un message pour l’informer des préparatifs que vous avez faits (destination, dates, préparatifs, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 246,
+   "frequence": 5,
+   "titre": "Inviter des amis à une visite culturelle",
+   "structure": "inviter",
+   "consigne": "Vous voulez organiser une visite culturelle dans votre ville. Vous envoyez un message pour inviter vos amis. Vous leur donnez toutes les informations nécessaires (activités, date, lieu, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 249,
+   "frequence": 5,
+   "titre": "Inviter des amis à découvrir un lieu touristique",
+   "structure": "inviter",
+   "consigne": "Vous souhaitez inviter vos amis à découvrir un lieu touristique que vous appréciez particulièrement. Dans un message amical, présentez ce lieu, expliquez pourquoi vous l’aimez et proposez une date, une heure et un hébergement pour cette visite."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 293,
+   "frequence": 5,
+   "titre": "Proposer un itinéraire de visite de votre pays",
+   "structure": "inviter",
+   "consigne": "Votre amie Jeanne envisage de visiter votre pays. Rédigez un message personnalisé lui proposant un itinéraire de visite. Incluez une variété de lieux tels que des villes, sites touristiques et monuments célèbres, en expliquant brièvement l’intérêt de chaque recommandation."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 292,
+   "frequence": 3,
+   "titre": "Proposer un hôtel à une amie et sa famille",
+   "structure": "inviter",
+   "consigne": "Votre amie Carole et sa famille prévoient de visiter votre ville prochainement. Dans un message, proposez-leur un hôtel où séjourner (tarifs, activités, transports, etc.)"
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 404,
+   "frequence": 3,
+   "titre": "Réserver un séjour dans un hôtel",
+   "structure": "formel",
+   "consigne": "Vous prévoyez de passer vos vacances en France. Vous écrivez un courriel à un hôtel pour réserver votre séjour. Précisez vos dates d’arrivée et de départ, le nombre de personnes et le type de chambre souhaité. Indiquez également vos préférences concernant les services de l’hôtel."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 18,
+   "categorie": "Voyage & tourisme",
+   "id": 405,
+   "frequence": 2,
+   "titre": "Présenter son projet de visite à Paris à un ami",
+   "structure": "raconter",
+   "consigne": "Vous voulez visiter Paris. Vous écrivez à votre ami(e) qui y habite. Vous lui expliquez votre projet, votre logement sur place et les moyens de transport que vous allez utiliser."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 275,
+   "frequence": 31,
+   "titre": "Inviter à un anniversaire surprise",
+   "structure": "inviter",
+   "consigne": "Écrivez un courriel à vos amis pour les inviter à un anniversaire surprise de votre meilleur(e) ami(e).(Lieu, date, horaire, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 284,
+   "frequence": 27,
+   "titre": "Inviter ses amis à son anniversaire au restaurant",
+   "structure": "inviter",
+   "consigne": "Vous souhaitez fêter votre anniversaire dans un restaurant. Vous invitez vos amis. Vous leur écrivez un courriel pour leur donner toutes les informations nécessaires (lieu, date, menu, prix, etc.) et vous leur demandez une réponse."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 277,
+   "frequence": 24,
+   "titre": "Décrire le château de votre mariage",
+   "structure": "repondre",
+   "consigne": "Vous avez invité votre ami Cédric à votre mariage au Château de Chombony et il vous a répondu qu’il ne connait pas ce château. Décrivez-le à votre ami (lieu, localisation, transports, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 250,
+   "frequence": 10,
+   "titre": "Décrire une grande fête de votre pays",
+   "structure": "repondre",
+   "consigne": "Vous avez reçu ce message de votre ami Thomas : « Salut ! Je ne connais pas bien la culture et les traditions de ton pays. Peux-tu me parler d’une grande fête célébrée chez toi ? À bientôt ! » Consigne : Répondez-lui en décrivant une fête importante de votre pays."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 314,
+   "frequence": 10,
+   "titre": "Inviter ses amis à une fête et demander de l'aide",
+   "structure": "inviter",
+   "consigne": "Vous voulez organiser une fête. Écrivez un message à vos amis pour les inviter et leur demander de vous aider à l’organiser (lieu, date, thème, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 383,
+   "frequence": 9,
+   "titre": "Inviter à une fête de fin d'année",
+   "structure": "inviter",
+   "consigne": "Écrire un message pour inviter vos amis à une fête de fin d’année (Date, lieu, programme)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 305,
+   "frequence": 8,
+   "titre": "Décrire les vêtements que vous souhaitez en cadeau",
+   "structure": "raconter",
+   "consigne": "Vous allez fêter votre anniversaire. Vos amis vous demandent ce que vous souhaitez comme cadeaux. Vous voulez des vêtements. Vous leur écrivez un message pour leur décrire les vêtements que vous aimeriez recevoir."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 399,
+   "frequence": 6,
+   "titre": "Inviter à son anniversaire et décrire la fête",
+   "structure": "inviter",
+   "consigne": "Écrivez un message à vos amis pour les inviter à votre anniversaire et leur raconter comment va se dérouler votre fête."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 321,
+   "frequence": 5,
+   "titre": "Proposer un cadeau commun pour un anniversaire",
+   "structure": "inviter",
+   "consigne": "Votre ami(e) va fêter son anniversaire. Écrivez un message à vos amis pour lui acheter un cadeau commun."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 397,
+   "frequence": 2,
+   "titre": "Inviter à son anniversaire et demander de l'aide",
+   "structure": "inviter",
+   "consigne": "« Vous allez fêter votre anniversaire. Vous envoyez un message à vos amis pour les inviter. Vous leur décrivez le programme de la soirée et leur demandez de l’aide pour l’organisation (60 mots minimum/120 mots maximum). »"
+  },
+  {
+   "tache": 1,
+   "categorie_id": 19,
+   "categorie": "Fêtes & célébrations",
+   "id": 406,
+   "frequence": 1,
+   "titre": "Inviter à une pendaison de crémaillère",
+   "structure": "inviter",
+   "consigne": "Vous venez d’emménager dans un nouveau logement. Vous écrivez un message à vos amis pour les inviter à une fête afin de célébrer votre déménagement. Vous précisez la date, l’heure, le lieu et le programme de la soirée."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 16,
+   "categorie": "Sport & activités physiques",
+   "id": 289,
+   "frequence": 21,
+   "titre": "Décrire sa salle de sport",
+   "structure": "repondre",
+   "consigne": "“Salut, j’ai appris que tu vas à une salle de sport et qu’elle est magnifique. Peux-tu m’en dire plus “. Écrivez un message pour répondre à votre ami concernant ce sujet."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 16,
+   "categorie": "Sport & activités physiques",
+   "id": 316,
+   "frequence": 16,
+   "titre": "Recommander une salle de sport du quartier",
+   "structure": "raconter",
+   "consigne": "Votre ami souhaite commencer à faire du sport. Rédigez un message pour lui recommander une salle de sport située dans votre quartier (localisation, tarifs, types d’activités, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 16,
+   "categorie": "Sport & activités physiques",
+   "id": 308,
+   "frequence": 15,
+   "titre": "Proposer à un ami de faire du sport ensemble",
+   "structure": "inviter",
+   "consigne": "Vous souhaitez faire du sport et vous voulez que votre ami vous accompagne. Écrivez-lui un message pour lui proposer de pratiquer ensemble."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 16,
+   "categorie": "Sport & activités physiques",
+   "id": 301,
+   "frequence": 13,
+   "titre": "Annonce : chercher un partenaire de sport",
+   "structure": "formel",
+   "consigne": "Écrivez un message dans le journal de votre université pour rechercher un partenaire avec qui faire du sport."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 16,
+   "categorie": "Sport & activités physiques",
+   "id": 375,
+   "frequence": 12,
+   "titre": "Témoignage : quel sportif êtes-vous ?",
+   "structure": "formel",
+   "consigne": "France Télévisions prépare un reportage sur le sport amateur. Et vous, quel sportif êtes-vous ? Envoyez-nous vos témoignages sur francetelevisions.fr."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 16,
+   "categorie": "Sport & activités physiques",
+   "id": 288,
+   "frequence": 10,
+   "titre": "Proposer un week-end sportif",
+   "structure": "inviter",
+   "consigne": "Écrivez un message à vos amis pour leur proposer de passer un week-end avec vous pour faire du sport."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 16,
+   "categorie": "Sport & activités physiques",
+   "id": 245,
+   "frequence": 9,
+   "titre": "Raconter une victoire sportive",
+   "structure": "raconter",
+   "consigne": "Vous faites du sport dans un club. Vous venez de remporter une compétition vous écrivez un courriel à vos amis pour leur raconter cet évènement sportif et annoncer votre réussite sportive."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 16,
+   "categorie": "Sport & activités physiques",
+   "id": 265,
+   "frequence": 7,
+   "titre": "Décrire son activité sportive",
+   "structure": "repondre",
+   "consigne": "Salut ! Je sais que tu fais du sport depuis le mois dernier. Ça m’intéresse beaucoup et j’aimerais bien venir avec toi. Tu peux m’en dire plus ? À bientôt ! Camille » Vous répondez à votre ami Camille. Dans votre message, vous décrivez votre activité sportive et vous donnez des informations utiles (lieu, durée, prix, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 16,
+   "categorie": "Sport & activités physiques",
+   "id": 362,
+   "frequence": 5,
+   "titre": "Inviter ses amis à un événement sportif",
+   "structure": "inviter",
+   "consigne": "Un évènement sportif aura lieu dans votre ville bientôt. Faites parvenir un message à vos amis pour les inviter (date, lieu, inscription, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 16,
+   "categorie": "Sport & activités physiques",
+   "id": 333,
+   "frequence": 4,
+   "titre": "Convaincre un ami de faire du sport",
+   "structure": "raconter",
+   "consigne": "Écrivez un message à votre ami pour le convaincre de pratiquer une activité physique."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 17,
+   "categorie": "Déménagement & nouvelle vie",
+   "id": 271,
+   "frequence": 15,
+   "titre": "Expliquer à un ami comment garder votre maison",
+   "structure": "repondre",
+   "consigne": "Salut ! Je suis d’accord pour m’occuper de ta maison et de ton jardin pendant tes vacances. Tu peux m’expliquer ce que je dois faire ? À bientôt, Cédric Consigne de la tâche : Vous répondez à Cédric. Dans votre message, vous décrivez ce qu’il doit faire chez vous pendant votre absence."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 17,
+   "categorie": "Déménagement & nouvelle vie",
+   "id": 243,
+   "frequence": 11,
+   "titre": "Se présenter dans le journal de la ville",
+   "structure": "formel",
+   "consigne": "le journal ” Bienvenue” compte publier un article qui parle des habitants de notre ville. Écrivez-nous un message qui sera diffusé dans ce numéro. Vous êtes récemment installé dans cette ville, et il vous est demandé de vous présenter et décrire ensuite tous vos lieux préférés au sein de cette ville."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 17,
+   "categorie": "Déménagement & nouvelle vie",
+   "id": 253,
+   "frequence": 11,
+   "titre": "Décrire son nouveau quartier",
+   "structure": "raconter",
+   "consigne": "Vous venez de vous installer dans une nouvelle ville. Vous écrivez un message à un(e) ami(e) pour décrire votre nouvel environnement (quartier, voisins, magasins, etc.)"
+  },
+  {
+   "tache": 1,
+   "categorie_id": 17,
+   "categorie": "Déménagement & nouvelle vie",
+   "id": 244,
+   "frequence": 10,
+   "titre": "Annoncer son déménagement et demander de l'aide",
+   "structure": "raconter",
+   "consigne": "Écrivez un message à votre ami(e) pour lui faire part de votre programme de déménagement vers votre nouveau logement, en demandant son aide (date, lieu, programme)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 17,
+   "categorie": "Déménagement & nouvelle vie",
+   "id": 304,
+   "frequence": 9,
+   "titre": "Donner de ses nouvelles après un déménagement",
+   "structure": "raconter",
+   "consigne": "Vous avez emménagé dans une nouvelle ville il y a un mois. Écrivez un courriel à votre ami Léo pour lui donner de vos nouvelles. Parlez-lui de votre appartement, du quartier, de la ville en général, et des activités que vous faites."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 17,
+   "categorie": "Déménagement & nouvelle vie",
+   "id": 274,
+   "frequence": 7,
+   "titre": "Organiser son déménagement avec des amis",
+   "structure": "raconter",
+   "consigne": "Vous allez déménager. Des amis ont accepté de vous aider. Vous leur écrivez un message collectif pour leur expliquer comment le déménagement va se passer (lieux, horaires, durée, trajet, tâches à faire, etc.)"
+  },
+  {
+   "tache": 1,
+   "categorie_id": 17,
+   "categorie": "Déménagement & nouvelle vie",
+   "id": 287,
+   "frequence": 7,
+   "titre": "Décrire l'appartement que vous allez louer",
+   "structure": "raconter",
+   "consigne": "Vous envisagez de déménager et avez trouvé un appartement. Vous souhaitez en informer un ami en lui fournissant les détails concernant le bien en question : nombre de pièces, emplacement et prix."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 17,
+   "categorie": "Déménagement & nouvelle vie",
+   "id": 291,
+   "frequence": 7,
+   "titre": "Message à une agence immobilière à Nice",
+   "structure": "formel",
+   "consigne": "Vous allez déménager à Nice, en France. Vous écrivez un message sur le site d’une agence immobilière. Vous donnez les informations nécessaires (superficie, budget, nombre de pièces, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 17,
+   "categorie": "Déménagement & nouvelle vie",
+   "id": 312,
+   "frequence": 5,
+   "titre": "Inviter une amie pour les vacances dans votre nouvelle ville",
+   "structure": "inviter",
+   "consigne": "Vous avez récemment déménagé dans une nouvelle ville. Invitez votre amie à venir passer les vacances chez vous."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 17,
+   "categorie": "Déménagement & nouvelle vie",
+   "id": 254,
+   "frequence": 3,
+   "titre": "Raconter son arrivée dans un nouveau pays",
+   "structure": "raconter",
+   "consigne": "Vous venez d’arriver dans un nouveau pays. Vous écrivez à vos amis pour leur raconter votre arrivée et décrire vos premières impressions."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 20,
+   "categorie": "Logement & appartement",
+   "id": 282,
+   "frequence": 21,
+   "titre": "Décrire les nouveaux locaux de l'entreprise",
+   "structure": "repondre",
+   "consigne": "Répondez au courriel de votre ami Lucas pour lui donner des informations sur les nouveaux locaux de votre entreprise (lieu, disposition des pièces, équipements, etc.)"
+  },
+  {
+   "tache": 1,
+   "categorie_id": 20,
+   "categorie": "Logement & appartement",
+   "id": 280,
+   "frequence": 15,
+   "titre": "Annonce : chercher un colocataire",
+   "structure": "formel",
+   "consigne": "Vous êtes locataire d’un appartement trop grand pour vous. Écrivez une annonce dans un journal pour chercher un colocataire. Il faut mentionner : la superficie, le caractère du colocataire, le prix, etc."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 20,
+   "categorie": "Logement & appartement",
+   "id": 319,
+   "frequence": 12,
+   "titre": "Décrire un marché de votre quartier",
+   "structure": "repondre",
+   "consigne": "Je vais bientôt vivre dans ton quartier. Je cherche un endroit sympathique pour faire mes courses. Est-ce que tu connais un marché intéressant ? Merci d’avance et à bientôt ! Bernard Vous répondez à votre ami Bernard. Dans votre message, vous décrivez un marché de votre quartier que vous aimez bien (lieu, horaires, produits, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 20,
+   "categorie": "Logement & appartement",
+   "id": 259,
+   "frequence": 9,
+   "titre": "Décrire un projet de décoration et demander de l'aide",
+   "structure": "raconter",
+   "consigne": "Vous voulez changer la décoration de votre appartement (meubles, peinture, objets, etc.). Vous écrivez un message à un(e) ami(e). Vous lui décrivez votre projet et vous lui demandez de vous aider."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 20,
+   "categorie": "Logement & appartement",
+   "id": 358,
+   "frequence": 8,
+   "titre": "Décrire son appartement à un ami qui va l'occuper",
+   "structure": "raconter",
+   "consigne": "Vous partez en voyage et vous laissez votre appartement à un ami qui veut venir rester chez vous pendant vos vacances. Vous lui envoyez un message pour décrire votre appartement (immeuble, logement, accès…)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 20,
+   "categorie": "Logement & appartement",
+   "id": 302,
+   "frequence": 7,
+   "titre": "Demander de l'aide pour trouver un logement",
+   "structure": "raconter",
+   "consigne": "Envoyez un courriel à votre ami francophone afin de lui demander de l’aide pour la recherche d’un logement, en lui fournissant toutes les informations nécessaires (type de logement, budget, date)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 20,
+   "categorie": "Logement & appartement",
+   "id": 330,
+   "frequence": 7,
+   "titre": "Répondre à un candidat pour louer votre appartement",
+   "structure": "formel",
+   "consigne": "Vous avez publié une annonce pour la location de votre appartement à Montréal. Écrivez un courriel pour répondre à une personne intéressée en lui fournissant des informations sur l’appartement (caractéristiques, loyer, quartier, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 20,
+   "categorie": "Logement & appartement",
+   "id": 306,
+   "frequence": 5,
+   "titre": "Demander des informations sur un appartement à louer",
+   "structure": "formel",
+   "consigne": "Vous avez consulté une annonce en ligne pour la location d’un appartement. Écrivez un courriel au propriétaire pour demander des informations sur l’appartement et le quartier."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 20,
+   "categorie": "Logement & appartement",
+   "id": 400,
+   "frequence": 4,
+   "titre": "Chercher un colocataire pour son appartement",
+   "structure": "formel",
+   "consigne": "Vous habitez dans un grand appartement et vous recherchez un colocataire. Décrivez le type de colocation que vous proposez ainsi que les caractéristiques de votre appartement."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 24,
+   "categorie": "Sorties & invitations",
+   "id": 269,
+   "frequence": 22,
+   "titre": "Proposer d'aller à un festival de cinéma",
+   "structure": "inviter",
+   "consigne": "Vous souhaitez assister à un festival de cinéma dans votre ville. Vous écrivez un message à votre ami(e) pour lui proposer de venir avec vous. Vous lui donnez toutes les informations nécessaires sur l’événement (films, dates et horaires, tarifs, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 24,
+   "categorie": "Sorties & invitations",
+   "id": 255,
+   "frequence": 12,
+   "titre": "Proposer d'aller dans un nouveau restaurant",
+   "structure": "inviter",
+   "consigne": "Un nouveau restaurant vient d’ouvrir près de chez vous. Vous écrivez à un(e) ami(e) pour lui proposer d’y aller avec vous. Vous décrivez le restaurant (cuisine, prix, décoration, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 24,
+   "categorie": "Sorties & invitations",
+   "id": 242,
+   "frequence": 11,
+   "titre": "Inviter un ami à passer une journée",
+   "structure": "inviter",
+   "consigne": "Écrivez un courriel à votre ami pour l’inviter à passer une journée avec vous (lieu, date, activités, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 24,
+   "categorie": "Sorties & invitations",
+   "id": 272,
+   "frequence": 10,
+   "titre": "Proposer une rencontre avec un auteur à la bibliothèque",
+   "structure": "inviter",
+   "consigne": "La bibliothèque de votre quartier propose une rencontre avec un(e) auteur(e). Vous souhaitez y aller avec un(e) ami(e). Vous lui écrivez un message. Vous décrivez l’événement et vous lui proposez de venir avec vous."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 24,
+   "categorie": "Sorties & invitations",
+   "id": 252,
+   "frequence": 6,
+   "titre": "Inviter ses collègues à un dîner de départ",
+   "structure": "raconter",
+   "consigne": "Vous terminez un séjour professionnel dans un pays étranger et vous souhaitez fêter votre départ. Vous écrivez un courriel à vos collègues pour les inviter au restaurant. Vous décrivez votre projet et vous leur donnez les informations nécessaires (adresse, date, heure, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 24,
+   "categorie": "Sorties & invitations",
+   "id": 401,
+   "frequence": 4,
+   "titre": "Proposer d'aller à un concert",
+   "structure": "inviter",
+   "consigne": "Vous souhaitez aller au concert de votre artiste préféré(e). Vous proposez à votre ami(e) de vous accompagner. Vous lui écrivez un courriel avec les informations utiles (date, prix, lieu, artiste, durée) (60 mots minimum/120 mots maximum)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 24,
+   "categorie": "Sorties & invitations",
+   "id": 403,
+   "frequence": 2,
+   "titre": "Décrire un nouveau restaurant à un ami",
+   "structure": "raconter",
+   "consigne": "Vous avez dîné dans un nouveau restaurant. Écrivez un message à votre ami pour lui décrire le restaurant : l’ambiance, la décoration, les plats et le service."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 21,
+   "categorie": "Travail & emploi",
+   "id": 251,
+   "frequence": 16,
+   "titre": "Décrire son nouveau travail à un ami",
+   "structure": "repondre",
+   "consigne": "Salut, Tu as commencé ton nouveau travail ! C’est comment ? Tu es content(e) ? Ali Vous répondez à votre ami Ali. Dans votre message, vous décrivez votre nouveau travail (lieu, collègues, etc.) et vous donnez vos impressions."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 21,
+   "categorie": "Travail & emploi",
+   "id": 317,
+   "frequence": 14,
+   "titre": "Annoncer son nouveau travail",
+   "structure": "raconter",
+   "consigne": "Vous avez trouvé un nouveau travail. Vous écrivez à votre amie francophone pour lui annoncer la bonne nouvelle. Vous décrivez votre poste, vos collègues et votre lieu de travail."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 21,
+   "categorie": "Travail & emploi",
+   "id": 328,
+   "frequence": 4,
+   "titre": "Raconter son entretien d'embauche",
+   "structure": "raconter",
+   "consigne": "Écrivez un message à votre ami(e) pour lui raconter votre entretien d’embauche (entreprise, salaire, type d’emploi, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 21,
+   "categorie": "Travail & emploi",
+   "id": 332,
+   "frequence": 3,
+   "titre": "Présenter les avantages de votre profession",
+   "structure": "formel",
+   "consigne": "Les professeurs de votre quartier veulent organiser une rencontre avec leurs élèves pour les orienter dans le choix de leurs futures professions, vous leur écrivez un mail pour leur donner les avantages de votre profession."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 21,
+   "categorie": "Travail & emploi",
+   "id": 396,
+   "frequence": 1,
+   "titre": "Raconter un travail d'été",
+   "structure": "raconter",
+   "consigne": "Vous avez effectué un travail temporaire en été. Vous écrivez un message à vos amis pour leur raconter ce que vous avez fait."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 22,
+   "categorie": "Loisirs en plein air",
+   "id": 270,
+   "frequence": 14,
+   "titre": "Décrire une sortie au parc de loisirs",
+   "structure": "repondre",
+   "consigne": "Parc de loisirs : “J’ai hâte de passer la journée avec toi demain. S’il te plaît, dis-moi, quelle activité nous pourrons faire ?”Répondez à votre ami(e) pour lui décrire la sortie (horaires, transport, activités, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 22,
+   "categorie": "Loisirs en plein air",
+   "id": 296,
+   "frequence": 14,
+   "titre": "Raconter un week-end à la campagne",
+   "structure": "raconter",
+   "consigne": "Vous avez passé un week-end à la campagne. Écrivez un message à votre ami(e) pour lui décrire ce qui s’est passé."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 22,
+   "categorie": "Loisirs en plein air",
+   "id": 334,
+   "frequence": 6,
+   "titre": "Proposer un endroit pour déjeuner en plein air",
+   "structure": "repondre",
+   "consigne": "Salut ! Je cherche un endroit pour déjeuner en plein air ce week-end. Qu’est-ce que tu me proposes ? À bientôt, Barbara. Vous répondez à votre amie Barbara. Vous décrivez le lieu (parc, jardin, terrasse, etc.)"
+  },
+  {
+   "tache": 1,
+   "categorie_id": 22,
+   "categorie": "Loisirs en plein air",
+   "id": 340,
+   "frequence": 4,
+   "titre": "Proposer un lieu de camping",
+   "structure": "inviter",
+   "consigne": "Écrire un message à votre amie pour lui proposer un lieu de camping (lieu, date, activités…)"
+  },
+  {
+   "tache": 1,
+   "categorie_id": 22,
+   "categorie": "Loisirs en plein air",
+   "id": 335,
+   "frequence": 2,
+   "titre": "Proposer un lieu pour un pique-nique",
+   "structure": "repondre",
+   "consigne": "L’été est arrivé ! Je vous propose de faire un pique-nique samedi prochain. Connaissez-vous un endroit sympa pour les enfants et les adultes où nous pouvons tous nous retrouver ? Bisous, à bientôt. Léa”Vous acceptez l’invitation de Léa et vous lui proposez un endroit pour organiser le pique-nique. Vous décrivez le lieu et expliquez quelles sont les activités possibles."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 23,
+   "categorie": "Études & formation",
+   "id": 248,
+   "frequence": 16,
+   "titre": "Répondre à une annonce pour pratiquer le français",
+   "structure": "formel",
+   "consigne": "Vous avez lu une annonce sur un site internet qui propose l’aide aux personnes qui souhaitent apprendre le français et les aider à trouver des personnes avec lesquelles elles peuvent pratiquer le français et qui leur permettront d’améliorer leur niveau. Envoyez un courriel pour répondre à cette annonce tout en vous présentant et en expliquant pourquoi vous voulez pratiquer cette langue."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 23,
+   "categorie": "Études & formation",
+   "id": 256,
+   "frequence": 15,
+   "titre": "Renseigner un ami sur votre école de langue",
+   "structure": "repondre",
+   "consigne": "Écrivez un message à votre ami(e) qui souhaite suivre des cours de langue dans votre école. Donnez les détails spécifiques pour aider votre ami(e) à faire son choix. (lieu, tarifs, types de cours disponibles, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 23,
+   "categorie": "Études & formation",
+   "id": 240,
+   "frequence": 9,
+   "titre": "Décrire votre nouvelle université",
+   "structure": "repondre",
+   "consigne": "« Salut, Comment ça va ? Alors, comment est la nouvelle université ? Est-ce que les étudiants sont sympas ? Comment sont les profs ? À bientôt. Alex »Vous répondez à Alex dans un message où vous décrivez votre université (professeurs, étudiants, activités, etc.)."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 23,
+   "categorie": "Études & formation",
+   "id": 402,
+   "frequence": 4,
+   "titre": "Décrire son école de langues",
+   "structure": "repondre",
+   "consigne": "Tu as pris des cours au centre de langues cultures pour tous ? Comment est cette école ? Bises, Paul Vous répondez à votre ami Paul. Vous décrivez l’école de langues (salle de cours, matériel, professeur, etc.)"
+  },
+  {
+   "tache": 1,
+   "categorie_id": 23,
+   "categorie": "Études & formation",
+   "id": 310,
+   "frequence": 3,
+   "titre": "Donner son avis sur son école de langue",
+   "structure": "repondre",
+   "consigne": "« Salut ! J’ai entendu que ton école de langue est super ! J’aimerais m’y inscrire aussi. Peux-tu me dire ce que tu en penses ? »Répondez à votre ami qui veut s’inscrire dans votre école de langue."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 25,
+   "categorie": "Achats & services",
+   "id": 276,
+   "frequence": 19,
+   "titre": "Expliquer les transports à un ami qui vient d'emménager",
+   "structure": "raconter",
+   "consigne": "Votre ami Mehdi vient d’emménager dans votre ville et cherche des renseignements sur les moyens de transport. Écrivez un message en lui donnant les informations nécessaires (types de transport, abonnement, tarif, etc.)"
+  },
+  {
+   "tache": 1,
+   "categorie_id": 25,
+   "categorie": "Achats & services",
+   "id": 247,
+   "frequence": 18,
+   "titre": "Répondre à une annonce : vendre son vélo",
+   "structure": "formel",
+   "consigne": "Je cherche un vélo en bon état et bon marché. Contactez-moi par courriel :[email protected] Vous avez un vélo à vendre. Vous écrivez un courriel pour décrire votre vélo et proposer un prix. Vous lui donnez un rendez-vous pour essayer le vélo."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 25,
+   "categorie": "Achats & services",
+   "id": 266,
+   "frequence": 15,
+   "titre": "Conseiller une amie sur les transports pour visiter la ville",
+   "structure": "repondre",
+   "consigne": "Je suis votre amie Anna et je compte passer un weekend dans ta ville. Donnez-moi des informations sur les moyens de transport pour explorer la ville. Répondez à Anna dans un message."
+  },
+  {
+   "tache": 1,
+   "categorie_id": 25,
+   "categorie": "Achats & services",
+   "id": 294,
+   "frequence": 10,
+   "titre": "Réclamation : objet cassé commandé en ligne",
+   "structure": "formel",
+   "consigne": "Vous avez commandé un objet sur Internet et après réception du colis, vous constatez que l’objet est cassé. Rédigez un e-mail au service clientèle pour signaler le problème, décrivez le dommage de l’objet et précisez ce que vous attendez comme solution."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 274,
+   "frequence": 23,
+   "titre": "Courrier des lecteurs : partir un an en voyage",
+   "structure": "avis",
+   "consigne": "COURRIER DES LECTEURS Tout quitter pour partir en voyage pendant un an : bonne ou mauvaise idée ? Répondez sur notre site Internet : “voyage.internaute.fr”. Vous écrivez un message sur ce site internet, vous répondez à la question posée en prenant des exemples de votre vie personnelle."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 281,
+   "frequence": 19,
+   "titre": "Réclamation à une agence de voyages",
+   "structure": "reclamer",
+   "consigne": "Vous faites une réclamation par rapport aux mauvaises prestations d’une agence de voyages suite à un voyage mal organisé. Exprimez votre mécontentement."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 323,
+   "frequence": 12,
+   "titre": "Raconter la visite d'un nouveau pays",
+   "structure": "raconter",
+   "consigne": "Vous avez visité un nouveau pays pendant vos vacances. Sur un site internet, racontez votre expérience et donnez votre opinion sur ce pays."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 371,
+   "frequence": 12,
+   "titre": "Raconter des vacances dans une belle région",
+   "structure": "raconter",
+   "consigne": "Vous avez passé des vacances formidables dans une belle région de votre pays. Vous écrivez un message à vos amis dans lequel vous racontez votre expérience. Vous expliquez pourquoi vous avez beaucoup aimé ce séjour."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 253,
+   "frequence": 9,
+   "titre": "Raconter la découverte d'une ville",
+   "structure": "raconter",
+   "consigne": "Vous avez visité une ville que vous ne connaissiez pas. Vous avez envie de partager votre découverte. Vous postez un message sur un site Internet dédié aux voyages. Racontez votre expérience et expliquez ce qui vous a plu et ce qui vous a déplu dans la ville."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 255,
+   "frequence": 9,
+   "titre": "Commentaire : des vacances au Canada",
+   "structure": "raconter",
+   "consigne": "Vous avez passé des vacances au Canada par le biais d’une agence de voyage. Écrivez un commentaire pour raconter votre expérience que vous avez vécue durant ce voyage."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 258,
+   "frequence": 8,
+   "titre": "Raconter une journée à la campagne",
+   "structure": "raconter",
+   "consigne": "Vous avez passé une journée à la campagne avec vos amis. À votre retour, vous écrivez un message sur votre forum pour raconter à vos amis comment cette journée s’est passée. Vous expliquez ce que vous avez aimé (activités, lieu, animaux, etc.)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 357,
+   "frequence": 7,
+   "titre": "Raconter son plus beau souvenir de voyage",
+   "structure": "raconter",
+   "consigne": "Écrivez un article de blog sur votre souvenir de voyage que vous avez aimé le plus."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 325,
+   "frequence": 4,
+   "titre": "Jeu concours : raconter son plus beau voyage",
+   "structure": "raconter",
+   "consigne": "« Jeu concours : »« Gagnez deux billets pour la destination de votre choix avec la compagnie Air Tropiques. Racontez votre plus beau voyage sur notre forum »Écrivez un message sur le forum de la compagnie Air Tropiques. Vous racontez votre plus beau voyage (date, destination, activités, etc.) et vous expliquez pourquoi ce voyage a été spécial pour vous."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 363,
+   "frequence": 4,
+   "titre": "Proposer des lieux à visiter à des amis en vacances",
+   "structure": "recommander",
+   "consigne": "Deux amis souhaitent passer deux semaines de congé chez vous. Écrivez-leur un message pour leur proposer des lieux à visiter (endroits historiques, restaurants, etc.)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 321,
+   "frequence": 2,
+   "titre": "Conseiller des sites et des plats à des amis en visite",
+   "structure": "recommander",
+   "consigne": "📩 Salut, tu vas bien ? Nous avons deux semaines de vacances en janvier et nous allons visiter ton pays. Nous cherchons des sites historiques et des plats locaux à découvrir. Qu’est-ce que tu nous conseilles ?– Aaron & Perla👉 Répondez à Aaron et Perla en leur faisant des suggestions et en justifiant votre choix avec votre propre expérience."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 396,
+   "frequence": 2,
+   "titre": "Tout quitter pour voyager pendant un an",
+   "structure": "raconter",
+   "consigne": "Vous avez décidé de laisser tout derrière vous pour voyager pendant un an. Rédigez un article de blog pour partager cette aventure unique."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 16,
+   "categorie": "Voyages & découvertes",
+   "id": 399,
+   "frequence": 1,
+   "titre": "Raconter un séjour dans son futur pays",
+   "structure": null,
+   "consigne": "Pour préparer votre installation dans un pays étranger, vous avez passé quelques jours de vacances là-bas. Vous envoyez un message à vos amis. Vous racontez votre séjour (rencontres, découvertes, etc.). Vous expliquez ce qui vous a plu ou déplu."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 276,
+   "frequence": 34,
+   "titre": "Raconter son apprentissage d'une langue étrangère",
+   "structure": "raconter",
+   "consigne": "Dans votre blog, racontez votre expérience de l’apprentissage d’une langue étrangère (vous écrivez sur un forum internet en racontant votre expérience en apprenant une langue étrangère)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 307,
+   "frequence": 21,
+   "titre": "Raconter ses études dans une université étrangère",
+   "structure": "raconter",
+   "consigne": "Vous avez déjà étudié dans une université à l’étranger. Écrivez un article sur votre blog pour raconter cette expérience."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 239,
+   "frequence": 19,
+   "titre": "Témoignage : étudier à l'étranger pendant un an",
+   "structure": "raconter",
+   "consigne": "« Chers internautes, J’ai 19 ans, je vais bientôt partir à l’étranger pour continuer mes études. J’aimerais bien lire les témoignages et avis des étudiants qui ont déjà fait des études loin de chez eux. Merci de me répondre. Julie »Vous avez fait des études à l’étranger pendant un an. Vous écrivez une réponse sur le forum. Vous racontez votre séjour à l’étranger, vous dites si vous avez aimé ou non cette expérience et vous dites pourquoi."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 289,
+   "frequence": 16,
+   "titre": "Donner son avis sur les formations en ligne",
+   "structure": "raconter",
+   "consigne": "Vous avez lu sur un forum un débat concernant les formations en ligne. Écrivez un message en décrivant votre expérience (cours de langue, formation professionnelle, etc.). Donnez votre avis sur ce que vous avez aimé et ce que vous n’avez pas."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 298,
+   "frequence": 13,
+   "titre": "Raconter son arrivée dans un pays étranger",
+   "structure": "raconter",
+   "consigne": "Écrivez un article de blog pour raconter votre arrivée dans un pays étranger en donnant vos impressions."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 267,
+   "frequence": 12,
+   "titre": "Accueillir un étudiant étranger chez soi",
+   "structure": "raconter",
+   "consigne": "Vous avez accueilli un(e) étudiant(e) étranger(ère) pendant une semaine chez vous. Sur votre blog, vous écrivez un article pour raconter cette semaine. Vous expliquez pourquoi vous avez aimé cette expérience."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 262,
+   "frequence": 9,
+   "titre": "Raconter une expérience professionnelle à l'étranger",
+   "structure": "raconter",
+   "consigne": "Vous êtes parti(e) travailler à l’étranger. Vous envoyez un message à vos amis pour raconter cette nouvelle expérience professionnelle. Vous expliquez ce que vous avez le plus aimé."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 327,
+   "frequence": 7,
+   "titre": "Raconter sa première semaine à l'université de Montréal",
+   "structure": "raconter",
+   "consigne": "Vous venez de commencer les cours à l’université de Montréal. Écrivez un message à votre ami pour lui raconter votre première semaine à l’université. Vous donnez votre opinion sur l’université et sur les cours."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 286,
+   "frequence": 6,
+   "titre": "Organiser une journée d'accueil pour de nouveaux étudiants",
+   "structure": "informer",
+   "consigne": "Votre école vous a chargé d’organiser une journée spéciale pour accueillir les nouveaux étudiants francophones. Vous rédigez un courriel destiné à ces étudiants dans lequel vous donnez tous les détails pour le bon déroulement de cette journée."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 291,
+   "frequence": 6,
+   "titre": "Raconter sa première semaine à l'école de langues",
+   "structure": "raconter",
+   "consigne": "Vous avez commencé à prendre des cours dans une école de langues. Vous envoyez un message à vos amis pour leur raconter comment s’est passée votre première semaine. Parlez de votre impression sur l’école et sur vos cours."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 356,
+   "frequence": 6,
+   "titre": "Avantages et inconvénients des études à l'étranger",
+   "structure": "avis",
+   "consigne": "Répondez en commentaire à une publication sur Facebook au sujet des études à l’étranger en citant les avantages et les inconvénients de cette expérience."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 17,
+   "categorie": "Études & formation",
+   "id": 392,
+   "frequence": 4,
+   "titre": "Raconter une formation suivie",
+   "structure": "raconter",
+   "consigne": "Vous avez suivi une formation (cours de langue, informatique, etc.). Sur un site Internet, vous écrivez un message pour raconter votre expérience (cours, participants, professeurs, etc.). Vous expliquez ce que vous avez aimé ou pas aimé pendant cette formation. (120 mots minimum / 150 mots maximum)"
+  },
+  {
+   "tache": 2,
+   "categorie_id": 18,
+   "categorie": "Logement & mode de vie",
+   "id": 256,
+   "frequence": 22,
+   "titre": "Raconter une brocante dans sa ville",
+   "structure": "raconter",
+   "consigne": "Vous avez participé à une brocante (achat / vente de produits d’occasion) dans votre ville. Sur votre blog personnel, racontez pourquoi vous avez aimé cette activité."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 18,
+   "categorie": "Logement & mode de vie",
+   "id": 284,
+   "frequence": 17,
+   "titre": "Quitter la ville pour s'installer à la campagne",
+   "structure": "raconter",
+   "consigne": "Vous avez quitté la ville afin de vous installer à la campagne. Sur votre blog, vous expliquez pourquoi vous avez fait ce choix et vous présentez les avantages de votre nouvelle vie."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 18,
+   "categorie": "Logement & mode de vie",
+   "id": 249,
+   "frequence": 16,
+   "titre": "Témoignage : vivre avec une personne âgée",
+   "structure": "raconter",
+   "consigne": "INFOS FAMILLES Vivre avec une personne âgée : comment faire ? Notre site cherche des témoignages. Vous avez vécu avec une personne âgée. Vous racontez votre expérience."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 18,
+   "categorie": "Logement & mode de vie",
+   "id": 238,
+   "frequence": 9,
+   "titre": "Quitter son réseau social préféré",
+   "structure": "raconter",
+   "consigne": "Vous avez décidé de ne plus utiliser votre réseau social préféré (Instagram, Facebook, etc.). Vous écrivez à vos amis pour leur raconter cette expérience et expliquer pourquoi vous avez pris cette décision."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 18,
+   "categorie": "Logement & mode de vie",
+   "id": 243,
+   "frequence": 9,
+   "titre": "Témoignage sur la colocation",
+   "structure": "raconter",
+   "consigne": "Le site «colocation.com» recherche des témoignages sur vos expériences de colocation. Vous avez déjà habité en colocation avec des amis. Vous racontez votre expérience aux membres du site internet. Vous donnez votre opinion sur ce mode de logement."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 18,
+   "categorie": "Logement & mode de vie",
+   "id": 293,
+   "frequence": 6,
+   "titre": "Raconter sa participation à une émission de télévision",
+   "structure": "raconter",
+   "consigne": "Racontez votre expérience personnelle de participation à une émission de télévision. Détaillez le contexte de votre participation, votre rôle dans l’émission, et les impressions que vous en avez retirées."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 18,
+   "categorie": "Logement & mode de vie",
+   "id": 312,
+   "frequence": 5,
+   "titre": "Avis : une télévision dans la chambre ?",
+   "structure": "avis",
+   "consigne": "« Que pensez-vous de l’installation d’une télévision dans la chambre ? »Partagez votre avis dans un article de blog."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 18,
+   "categorie": "Logement & mode de vie",
+   "id": 278,
+   "frequence": 1,
+   "titre": "Forum : maison de retraite ou soutien à domicile ?",
+   "structure": "avis",
+   "consigne": "Les maisons de retraite peuvent éloigner les personnes âgées de leur famille et créer un sentiment d’abandon. De plus, les conditions de vie ne sont pas toujours idéales et il arrive que certains établissements manquent de personnel qualifié. Je crois que le soutien à domicile est une meilleure option pour vieillir en famille. Jean, retraité"
+  },
+  {
+   "tache": 2,
+   "categorie_id": 18,
+   "categorie": "Logement & mode de vie",
+   "id": 324,
+   "frequence": 1,
+   "titre": "Répondre à une annonce de location d'appartement",
+   "structure": "informer",
+   "consigne": "Vous avez mis une annonce en ligne pour la location de votre appartement. Écrivez un courriel pour donner les informations sur l’appartement et le quartier."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 18,
+   "categorie": "Logement & mode de vie",
+   "id": 391,
+   "frequence": 1,
+   "titre": "Courriel pour vendre son vélo",
+   "structure": "informer",
+   "consigne": "Vous voulez vendre votre vélo. Vous écrivez un courriel à cette adresse en précisant les caractéristiques de votre vélo."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 19,
+   "categorie": "Culture & spectacles",
+   "id": 275,
+   "frequence": 19,
+   "titre": "Exprimer son admiration pour une personnalité",
+   "structure": "recommander",
+   "consigne": "Exprimez votre admiration pour une personnalité, célèbre ou non, en vous appuyant sur ses actions spécifiques. Rédigez un article de blog en détaillant les actions remarquables de cette personne et expliquez pourquoi vous l’aimez."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 19,
+   "categorie": "Culture & spectacles",
+   "id": 277,
+   "frequence": 15,
+   "titre": "Raconter un spectacle que vous avez aimé",
+   "structure": "raconter",
+   "consigne": "Vous êtes allés voir un spectacle (film, pièce de théâtre, concert, etc.) avec des amis. Vous l’avez aimé. Sur votre blog, vous racontez votre soirée et vous expliquez pourquoi vous avez aimé le spectacle."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 19,
+   "categorie": "Culture & spectacles",
+   "id": 248,
+   "frequence": 13,
+   "titre": "Raconter son film préféré d'un festival",
+   "structure": "raconter",
+   "consigne": "Vous avez assisté à un festival de cinéma. Vous avez vu plusieurs films. Sur votre site personnel, vous racontez le film que vous avez préféré. Vous expliquez votre choix."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 19,
+   "categorie": "Culture & spectacles",
+   "id": 294,
+   "frequence": 10,
+   "titre": "Raconter la visite d'une exposition",
+   "structure": "raconter",
+   "consigne": "Vous avez visité une exposition de votre artiste préféré. Rédigez un article exprimant votre expérience lors de la visite. Décrivez ce que vous avez vu et vos impressions."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 19,
+   "categorie": "Culture & spectacles",
+   "id": 268,
+   "frequence": 9,
+   "titre": "Raconter un salon du livre",
+   "structure": "raconter",
+   "consigne": "Écrivez un message à vos amis pour leur raconter votre expérience lors d’un salon du livre (conférence, expositions et rencontre avec les auteurs…)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 19,
+   "categorie": "Culture & spectacles",
+   "id": 326,
+   "frequence": 9,
+   "titre": "Raconter un événement récent",
+   "structure": "raconter",
+   "consigne": "Écrivez un article de blog sur un évènement auquel vous avez assisté récemment (festival, cérémonie, fête, etc.)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 19,
+   "categorie": "Culture & spectacles",
+   "id": 285,
+   "frequence": 7,
+   "titre": "Raconter un spectacle de théâtre dans sa ville",
+   "structure": "raconter",
+   "consigne": "Une troupe de théâtre s’est installée dans votre ville, et vous avez assisté à l’un de ses spectacles. Rédigez un article de blog pour décrire cette expérience."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 19,
+   "categorie": "Culture & spectacles",
+   "id": 247,
+   "frequence": 5,
+   "titre": "Article : un festival décevant",
+   "structure": "reclamer",
+   "consigne": "Vous avez assisté à un festival (de musique, de cinéma, de gastronomie…) mais vous avez été déçu. Rédigez un article sur votre blog dans lequel vous expliquez ce qui ne vous a pas plu."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 19,
+   "categorie": "Culture & spectacles",
+   "id": 351,
+   "frequence": 4,
+   "titre": "Raconter un concours artistique",
+   "structure": "raconter",
+   "consigne": "Vous avez participé à un concours artistique (musique, danse, dessin, etc.) sur votre blog, vous écrivez un court article pour raconter cet événement. Vous expliquez ce que vous avez aimé."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 21,
+   "categorie": "Engagement & environnement",
+   "id": 282,
+   "frequence": 21,
+   "titre": "Raconter « Une semaine sans voiture »",
+   "structure": "raconter",
+   "consigne": "Vous avez assisté à un événement intitulé « Une semaine sans voiture ». Racontez votre expérience et donnez votre impression sur cette initiative. Décrivez le déroulement de l’événement (dates, lieu, activités proposées)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 21,
+   "categorie": "Engagement & environnement",
+   "id": 254,
+   "frequence": 17,
+   "titre": "Convaincre de rejoindre une association d'aide aux aînés",
+   "structure": "raconter",
+   "consigne": "Vous travaillez dans une association qui aide les personnes âgées. Rédigez un article de blog pour raconter vos expériences et convaincre d’autres personnes de rejoindre l’association."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 21,
+   "categorie": "Engagement & environnement",
+   "id": 316,
+   "frequence": 12,
+   "titre": "L'utilité d'une association de quartier pour enfants",
+   "structure": "raconter",
+   "consigne": "Vous faites partie d’une association de quartier qui propose des activités aux enfants (aide aux devoirs, sorties, jeux, etc.). Sur votre site internet, vous racontez votre expérience et vous expliquez pourquoi ce type d’association est utile."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 21,
+   "categorie": "Engagement & environnement",
+   "id": 251,
+   "frequence": 10,
+   "titre": "Journée mondiale du nettoyage de la planète",
+   "structure": "raconter",
+   "consigne": "Vous avez participé à une action pour la « Journée mondiale du nettoyage de notre planète ». Vous avez ramassé des déchets dans un lieu public (plage, forêt, rue, etc.) avec d’autres personnes. Vous racontez cette expérience à vos amis. Vous expliquez pourquoi il est important de participer à ce type d’action."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 21,
+   "categorie": "Engagement & environnement",
+   "id": 244,
+   "frequence": 5,
+   "titre": "Raconter une soirée écologique à l'université",
+   "structure": "raconter",
+   "consigne": "Vous avez assisté à une soirée écologique pour protéger la planète qui avait lieu dans votre université. Racontez-la dans votre blog et expliquez pourquoi vous l’avez aimée."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 21,
+   "categorie": "Engagement & environnement",
+   "id": 397,
+   "frequence": 3,
+   "titre": "Raconter une journée d'échange sans argent",
+   "structure": null,
+   "consigne": "Vous avez participé à une journée durant laquelle les habitants de votre quartier pouvaient échanger des objets et des services sans utiliser d’argent. Sur votre blog, racontez cette expérience, expliquez ce que vous avez échangé et donnez votre avis sur cette initiative."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 21,
+   "categorie": "Engagement & environnement",
+   "id": 387,
+   "frequence": 1,
+   "titre": "Raconter une action de bénévolat pour la nature",
+   "structure": "raconter",
+   "consigne": "Vous avez participé à une activité de bénévolat pour protéger la nature et l’écosystème. Répondez en commentaire et partagez votre expérience."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 23,
+   "categorie": "Travail & vie professionnelle",
+   "id": 245,
+   "frequence": 10,
+   "titre": "Raconter un travail temporaire d'été",
+   "structure": "raconter",
+   "consigne": "Écrivez un message à vos amis pour leur partager votre expérience de travail temporaire effectué durant les vacances d’été."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 23,
+   "categorie": "Travail & vie professionnelle",
+   "id": 240,
+   "frequence": 9,
+   "titre": "Raconter une journée de formation",
+   "structure": "raconter",
+   "consigne": "Vous avez participé à une journée de formation dans votre entreprise. Écrivez un courriel à vos collègues pour raconter cette journée et exprimer ce que vous avez apprécié."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 23,
+   "categorie": "Travail & vie professionnelle",
+   "id": 261,
+   "frequence": 7,
+   "titre": "Raconter sa première semaine de travail",
+   "structure": "raconter",
+   "consigne": "Vous venez d’avoir un nouveau travail. Envoyez un courriel à vos amis pour leur raconter comment vous avez passé votre première semaine de travail (entreprise, poste, tâches, etc.)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 23,
+   "categorie": "Travail & vie professionnelle",
+   "id": 263,
+   "frequence": 7,
+   "titre": "Forum : tout quitter pour changer de vie",
+   "structure": "avis",
+   "consigne": "Tout quitter pour changer de vie ? Il y a deux ans, nous avons décidé de changer de vie. Paul a quitté son poste de banquier à Paris et nous avons ouvert une boulangerie à Calgary ! Que pensez-vous de cette décision ? Avez-vous déjà vécu un grand changement, professionnel ou personnel ? Paul et Naïma » Vous avez lu ce message sur un forum internet. Vous répondez à Paul et Naïma. Dans votre message, vous donnez votre opinion sur le choix de Paul et de Naïma et vous racontez comment vous feriez si vous étiez à leur place."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 23,
+   "categorie": "Travail & vie professionnelle",
+   "id": 310,
+   "frequence": 5,
+   "titre": "Raconter le pique-nique de l'entreprise",
+   "structure": "raconter",
+   "consigne": "Écrivez un article pour le journal de l’entreprise pour raconter le pique-nique que vous avez fait avec vos collègues de travail. Décrivez l’ambiance, les plats apportés, les activités faites ensemble et les meilleurs moments de la journée."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 23,
+   "categorie": "Travail & vie professionnelle",
+   "id": 394,
+   "frequence": 4,
+   "titre": "Présenter son métier à des élèves",
+   "structure": "raconter",
+   "consigne": "Les professeurs de l’école de votre quartier souhaitent présenter différents métiers aux élèves. Vous voulez participer à ce projet pour parler de votre expérience. Vous leur écrivez. Vous décrivez votre profession (activités, collègues, etc.). Vous expliquez pourquoi vous trouvez votre métier intéressant (120 mots minimum/150 mots maximum)"
+  },
+  {
+   "tache": 2,
+   "categorie_id": 23,
+   "categorie": "Travail & vie professionnelle",
+   "id": 398,
+   "frequence": 3,
+   "titre": "Présenter le métier que l'on aime",
+   "structure": null,
+   "consigne": "Vous tenez un blog sur la vie professionnelle. Vous rédigez un article pour présenter le métier que vous aimez : vous expliquez en quoi il consiste, pourquoi il vous plaît, les qualités qu’il demande et vous donnez des conseils à ceux qui voudraient l’exercer."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 25,
+   "categorie": "Cuisine & alimentation",
+   "id": 265,
+   "frequence": 10,
+   "titre": "Expliquer pourquoi vous avez changé d'alimentation",
+   "structure": "raconter",
+   "consigne": "Écrivez un article sur votre blog pour raconter pourquoi vous avez décidé de changer votre alimentation (vos habitudes alimentaires)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 25,
+   "categorie": "Cuisine & alimentation",
+   "id": 271,
+   "frequence": 10,
+   "titre": "Semaine du goût : découvrir les cuisines du monde",
+   "structure": "raconter",
+   "consigne": "Dans le cadre de la Semaine du goût, vous avez participé à une activité pour découvrir les cuisines du monde. Vous écrivez un article pour le site Internet de votre ville. Dans cet article, vous racontez votre expérience et vous expliquez ce que vous avez aimé."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 25,
+   "categorie": "Cuisine & alimentation",
+   "id": 259,
+   "frequence": 9,
+   "titre": "Raconter un concours de cuisine",
+   "structure": "raconter",
+   "consigne": "Vous avez participé à un concours de cuisine, vous allez décrire vos souvenirs dans votre blog en indiquant les détails."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 25,
+   "categorie": "Cuisine & alimentation",
+   "id": 304,
+   "frequence": 8,
+   "titre": "Les habitudes alimentaires de votre pays",
+   "structure": "recommander",
+   "consigne": "www.manger-international.com Ce mois-ci, nous nous intéressons aux habitudes alimentaires dans le monde. Racontez-nous comment mangent les habitants de votre pays ! Les 10 premiers témoignages seront publiés sur notre site ! Vous avez lu cette annonce Vous écrivez un article pour les lecteurs du site www.manger-international.com. Vous expliquez comment mangent les habitants de votre pays et vous indiquez quelles habitudes vous plaisent ou vous déplaisent, et pourquoi ?"
+  },
+  {
+   "tache": 2,
+   "categorie_id": 25,
+   "categorie": "Cuisine & alimentation",
+   "id": 395,
+   "frequence": 6,
+   "titre": "Raconter sa dernière visite au restaurant",
+   "structure": "raconter",
+   "consigne": "Sur votre blog, parlez de votre dernière visite à un restaurant (l’endroit, la nourriture, le service, etc.). Racontez ce que vous avez vécu et dites ce qui vous a vraiment plu."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 25,
+   "categorie": "Cuisine & alimentation",
+   "id": 359,
+   "frequence": 5,
+   "titre": "Raconter un cours de cuisine",
+   "structure": "raconter",
+   "consigne": "Vous avez suivi un cours de cuisine. Rédigez un article de blog pour décrire ce souvenir en indiquant les détails."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 25,
+   "categorie": "Cuisine & alimentation",
+   "id": 393,
+   "frequence": 2,
+   "titre": "Raconter une journée de concours de cuisine",
+   "structure": "raconter",
+   "consigne": "« Vous avez participé à un concours de cuisine. Sur votre site Internet, vous écrivez un court article pour raconter cette journée. Vous expliquez pourquoi vous avez aimé ou pourquoi vous n’avez pas aimé cette expérience (120 mots minimum/150 mots maximum). »"
+  },
+  {
+   "tache": 2,
+   "categorie_id": 20,
+   "categorie": "Fêtes & célébrations",
+   "id": 246,
+   "frequence": 19,
+   "titre": "Raconter une fête de famille",
+   "structure": "raconter",
+   "consigne": "Vous avez été invité(e) à une fête en famille. Vous envoyez un message à vos amis pour raconter cette fête. Vous expliquez ce que vous avez le plus aimé."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 20,
+   "categorie": "Fêtes & célébrations",
+   "id": 315,
+   "frequence": 17,
+   "titre": "Raconter un événement marquant",
+   "structure": "raconter",
+   "consigne": "Vous avez participé à un événement qui vous a marqué (anniversaire, mariage, etc.). Racontez votre souvenir en décrivant ce qui vous a le plus marqué."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 20,
+   "categorie": "Fêtes & célébrations",
+   "id": 297,
+   "frequence": 16,
+   "titre": "Proposer une salle pour la fête de fin d'année",
+   "structure": "informer",
+   "consigne": "Votre direction est à la recherche d’une salle pour la fête de fin d’année, capable d’accueillir 100 invités. Rédigez un message à la direction pour lui dire que vous avez trouvé un local idéal. (lieu, tarifs, services, etc.)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 20,
+   "categorie": "Fêtes & célébrations",
+   "id": 264,
+   "frequence": 14,
+   "titre": "Raconter la fête des voisins",
+   "structure": "raconter",
+   "consigne": "Vous avez assisté à une fête de voisins du quartier, écrivez un blog pour montrer pourquoi vous avez aimé cette fête."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 20,
+   "categorie": "Fêtes & célébrations",
+   "id": 303,
+   "frequence": 9,
+   "titre": "Raconter une fête traditionnelle",
+   "structure": "raconter",
+   "consigne": "Vous avez assisté à une fête traditionnelle dans votre pays ou à l’étranger. Racontez-la dans votre blog et dites pourquoi vous l’avez aimée."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 20,
+   "categorie": "Fêtes & célébrations",
+   "id": 317,
+   "frequence": 5,
+   "titre": "Proposer un local pour une fête de 100 personnes",
+   "structure": "informer",
+   "consigne": "La direction d’une école de musique cherche un endroit où organiser une fête pour 100 personnes. Écrivez un courriel pour les informer que vous avez trouvé un local (lieu, tarifs, service, etc.)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 22,
+   "categorie": "Musique & concerts",
+   "id": 242,
+   "frequence": 29,
+   "titre": "Concours de blog : mon artiste préféré",
+   "structure": "raconter",
+   "consigne": "Vous avez participé à un concours pour gagner un séjour de deux semaines dans votre ville préférée. Le thème de ce concours est “Mon artiste préféré“. Écrivez un article de blog pour parler de votre artiste préféré."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 22,
+   "categorie": "Musique & concerts",
+   "id": 241,
+   "frequence": 11,
+   "titre": "Raconter le concert de son artiste favori",
+   "structure": "raconter",
+   "consigne": "Vous venez d’assister au concert de votre artiste favori. Vous écrivez un article sur votre blog personnel, pour partager cette expérience et inciter vos amis et les autres à assister à son prochain concert."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 22,
+   "categorie": "Musique & concerts",
+   "id": 257,
+   "frequence": 8,
+   "titre": "Raconter une journée à l'école de musique",
+   "structure": "raconter",
+   "consigne": "« École de musique ! Cours Gratuits, Concerts, Jeux. Rendez-Vous Vendredi, À partir de 9 Heures »Vous avez participé à cet évènement. Vous écrivez à vos amis pour raconter votre expérience et vous donnez votre opinion sur cette journée."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 22,
+   "categorie": "Musique & concerts",
+   "id": 287,
+   "frequence": 7,
+   "titre": "Raconter un festival de musique gratuit",
+   "structure": "raconter",
+   "consigne": "Une annonce de festival de musique gratuit a été publiée dans votre ville, et vous avez profité de cette occasion pour y assister avec votre ami. Écrivez un article de blog pour raconter l’expérience que vous avez vécue lors de cet événement musical."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 22,
+   "categorie": "Musique & concerts",
+   "id": 330,
+   "frequence": 3,
+   "titre": "Inviter un ami au concert de son musicien préféré",
+   "structure": "informer",
+   "consigne": "Écrivez un courriel à votre ami pour l’inviter à vous accompagner au concert de votre musicien préféré en lui précisant tous les détails (heure, tarif, lieu…)"
+  },
+  {
+   "tache": 2,
+   "categorie_id": 24,
+   "categorie": "Sport & loisirs",
+   "id": 290,
+   "frequence": 13,
+   "titre": "Donner son avis sur une salle de sport",
+   "structure": "raconter",
+   "consigne": "Vous avez participé à un cours de sport dans une salle. Écrivez un article dans votre blog parlant de cette expérience et en exprimant également votre avis par rapport à cette salle."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 24,
+   "categorie": "Sport & loisirs",
+   "id": 272,
+   "frequence": 12,
+   "titre": "Raconter une nouvelle activité de loisir",
+   "structure": "raconter",
+   "consigne": "Vous avez commencé une nouvelle activité de loisir (danse, peinture, sport, etc.). Vous écrivez un message à vos amis pour raconter votre expérience et pour donner votre opinion sur cette activité."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 24,
+   "categorie": "Sport & loisirs",
+   "id": 314,
+   "frequence": 10,
+   "titre": "Raconter une compétition sportive",
+   "structure": "raconter",
+   "consigne": "Vous avez participé à une compétition sportive, racontez votre expérience sur un site internet et donnez votre avis (lieu, date, organisation)."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 24,
+   "categorie": "Sport & loisirs",
+   "id": 250,
+   "frequence": 7,
+   "titre": "Raconter une nouvelle activité sportive",
+   "structure": "raconter",
+   "consigne": "Vous avez commencé une nouvelle activité sportive. Sur votre blog, vous racontez votre expérience. Vous expliquez pourquoi cette activité peut être intéressante pour tout le monde."
+  },
+  {
+   "tache": 2,
+   "categorie_id": 24,
+   "categorie": "Sport & loisirs",
+   "id": 252,
+   "frequence": 3,
+   "titre": "Annonce : chercher un partenaire de sport",
+   "structure": "informer",
+   "consigne": "Vous cherchez un(e) partenaire de sport. Vous publiez un message sur le site Internet des étudiants de votre école. Vous précisez vos disponibilités."
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 261,
+   "frequence": 26,
+   "theme": "La restauration rapide",
+   "documents": [
+    "Les restaurants rapides se distinguent par leur engagement à proposer une variété de plats équilibrés, respectant strictement les normes d’hygiène. En laissant aux clients la liberté de composer leur propre menu, ces établissements les responsabilisent dans leurs choix alimentaires, tout en satisfaisant leurs préférences gustatives.",
+    "Les spécialistes affirment que manger régulièrement dans des restaurants de fast-food, qui proposent de la restauration rapide, est dangereux pour la santé. La nourriture servie est souvent la même : frites, hamburgers et boissons sucrées. Ces aliments contiennent une grande quantité de calories, bien trop pour un seul repas. De plus, la plupart des produits dans ces restaurants sont emballés dans du plastique. Par conséquent, manger dans un fast-food augmente la production de déchets plastiques, ce qui est nuisible pour l’environnement."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 269,
+   "frequence": 22,
+   "theme": "Cuisinier amateur ou cuisinier professionnel ?",
+   "documents": [
+    "Les amateurs ont fait des recettes réussies, mais ils manquent toujours des compétences et des technique, c’est pourquoi la formations et l’expérience sont nécessaires pour être un vrai cuisinier.",
+    "Il parle des cuisiniers qui ont appris le métier de cuisiniers sur internet et qui ont le buzz sur les réseaux sociaux il raconte aussi l’histoire d’une amatrice qui est devenue professionnelle et qui a rédigé plusieurs livres sur la cuisine pour les amateurs de cuisine à la maison."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 282,
+   "frequence": 15,
+   "theme": "Les produits faits maison : pour ou contre ?",
+   "documents": [
+    "Fabriquer vos propres produits biologiques à la maison offre un contrôle total sur les ingrédients, garantissant des options plus saines et personnalisées. Cela contribue également à réduire les déchets plastiques grâce à des emballages réutilisables. De plus, vous économiserez de l’argent à long terme et développerez des compétences créatives, favorisant ainsi un mode de vie plus durable.",
+    "Cependant, la fabrication de produits biologiques à domicile comporte des risques. Les erreurs de formulation peuvent entraîner des produits inefficaces ou irritants. De plus, le temps et les efforts nécessaires pour trouver et préparer les ingrédients peuvent être contraignants. Il y a également un manque de garantie de sécurité et de stabilité des produits faits maison, avec un risque accru de contamination bactérienne si les produits ne sont pas correctement conservés. Enfin, le coût initial élevé pour l’achat d’ingrédients de qualité peut être dissuasif pour certains."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 283,
+   "frequence": 13,
+   "theme": "Livraison de repas au bureau : pour ou contre ?",
+   "documents": [
+    "La livraison de repas permet de gagner du temps. Par exemple, quand on travaille, on peut se faire livrer un repas au bureau sans se déplacer. On perd moins de temps pendant la pause déjeuner, on rentre donc plus tôt chez soi. Généralement, cela offre plus de choix : si un de nos collègues veut commander une pizza mais que nous souhaitons manger des sushis, plus de disputes, il suffit de commander des plats dans différents restaurants. L’autre avantage de ce nouveau mode de consommation est qu’il est disponible à toute heure. En effet, on trouve toujours des restaurants qui restent ouverts 24 heures sur 24. Céline, 25 ans",
+    "Cette pratique révèle souvent des inconvénients à cause de sa notoriété montante. Certains jours, il arrive que les responsables de livraisons soient envahis par un grand nombre de livraisons à faire et cela risque de générer des perturbations liées au stress de l’attente. De même pour les employés, une trop longue heure de travail peut causer un état de fatigue si ce dernier ne quitte pas son bureau pour le repas. Dans tous les cas, il est recommandé de toujours marquer des temps de pause lors des durs labeurs."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 262,
+   "frequence": 10,
+   "theme": "Faire ses courses alimentaires chez les producteurs locaux ou au supermarché",
+   "documents": [
+    "Jean, qui vit à la campagne, favorise l’achat des produits alimentaires directement à la ferme pour la bonne qualité, quitte à payer un peu plus cher.",
+    "Camille, qui vit en ville, préfère faire ses courses au supermarché pour la variété qu’il propose et pour les prix abordables."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 305,
+   "frequence": 8,
+   "theme": "Menus sans viande à la cantine scolaire",
+   "documents": [
+    "De plus en plus d’écoles décident de mettre en place un menu sans viande dans les cantines, au moins deux fois par semaine. Certaines études ont montré que les enfants consomment trop de protéines animales. C’est donc une question de santé : les écoles ont choisi de remplacer la viande par d’autres produits (soja, céréales, légumes), moins gras et utiles à la croissance des enfants. Ces menus sans viande à la cantine reviennent moins cher aux familles. Cette idée plaît beaucoup aux parents comme aux enfants.",
+    "La décision de supprimer la viande dans les cantines ne plaît pas à tout le monde. En effet, c’est un produit cher : la cantine est le seul endroit où les enfants de familles en difficulté peuvent manger. Les producteurs locaux de viande sont également mécontents : une partie de leur production est réservée aux cantines, il s’agit donc d’une perte financière. Enfin, beaucoup d’enfants interrogés déclarent tout de même préférer les steaks de bœuf aux steaks de soja qui, selon eux, ont peu de goût."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 302,
+   "frequence": 7,
+   "theme": "Faut-il continuer à consommer de la viande ?",
+   "documents": [
+    "Daniel :\nJe suis contre la consommation de viande en raison de préoccupations éthiques, environnementales et sanitaires. Éthiquement, je crois que tous les animaux ont droit à la vie et à la liberté, et que l’élevage industriel implique souvent des traitements inhumains. Environnementalement, l’élevage d’animaux pour la viande est une source majeure de gaz à effet de serre et nécessite une grande quantité de terres et d’eau, ce qui contribue au changement climatique et à la déforestation.",
+    "Alain :\nJe suis d’accord avec la consommation de viande, car elle est une source essentielle de protéines, de vitamines B et de minéraux comme le fer et le zinc. Bien que l’on puisse obtenir ces nutriments à partir de sources végétales, ils sont souvent plus accessibles et plus facilement absorbés par le corps lorsqu’ils proviennent de sources animales. De plus, la viande fait partie intégrante de nombreux régimes culturels et traditions culinaires, ce qui ajoute à sa valeur au-delà de la nutrition. Cependant, il est crucial de se procurer de la viande de manière responsable, en soutenant des pratiques d’élevage éthiques et durables."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 346,
+   "frequence": 5,
+   "theme": "Les produits faits maison",
+   "documents": [
+    "Il est aujourd’hui possible de fabriquer soi-même tout type de produits à la maison : des\nshampooings, des savons, des crèmes, du maquillage mais aussi des produits d’entretien\npour faire le ménage. C’est formidable car on peut ainsi contrôler leur composition. Il est\npréférable de sélectionner des ingrédients et des parfums naturels qui ne contiennent pas\nd’éléments chimiques. Par ailleurs, la fabrication maison permet de réduire les emballages et\ndonc les déchets.\nN’hésitez plus : fabriquez vos propres produits !",
+    "Vous préférez fabriquer vous-même votre savon au lieu de l’acheter ? Attention, il y a des\nrisques pour la santé si vous ne choisissez pas les bons ingrédients ou si les règles\nd’hygiène ne sont pas respectées. Ainsi, avant de vous lancer, il est nécessaire de bien se\nrenseigner et de suivre les règles strictes de fabrication et de conservation.\nDe plus, même si ces produits coûtent moins cher et représentent une économie d’argent au\nquotidien, la fabrication « maison » prend souvent beaucoup de temps."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 379,
+   "frequence": 3,
+   "theme": "L'agriculture urbaine : pour ou contre ?",
+   "documents": [
+    "Nadia, 34 ans, membre d’un jardin communautaire : « Depuis trois ans, je cultive des tomates, des herbes et des courgettes sur un terrain partagé au cœur de mon quartier. Pour moi, l’agriculture en ville est une vraie solution d’avenir. D’abord, elle permet de manger des légumes frais, cultivés à quelques mètres de chez soi, sans transport ni emballage. Ensuite, elle rapproche les gens : au jardin, je rencontre des voisins de tous les âges et de toutes les origines, et nous échangeons nos conseils et nos récoltes. Enfin, les potagers et les toits verts rafraîchissent les villes, attirent les insectes et les oiseaux et rendent nos quartiers plus agréables. Les villes doivent encourager ces projets au lieu de tout bétonner. »",
+    "Marc, 52 ans, agriculteur : « Je comprends l’enthousiasme pour les jardins urbains, mais soyons réalistes : la ville n’est pas faite pour produire de la nourriture. Les sols y sont souvent pollués, l’air est chargé de gaz d’échappement et l’espace coûte cher. Un potager sur un toit ne nourrira jamais une famille toute l’année ; c’est un loisir, pas une véritable agriculture. Pendant ce temps, les terrains disponibles en ville manquent pour construire des logements, dont les habitants ont réellement besoin. Produire des aliments, c’est notre métier, en campagne, avec de vraies terres et de vraies machines. Plutôt que d’investir dans des fermes de quartier, il vaudrait mieux soutenir les agriculteurs locaux et améliorer les marchés de producteurs en ville. »"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 264,
+   "frequence": 2,
+   "theme": "La restauration rapide",
+   "documents": [
+    "Je suis tout à fait contre les chaînes de restauration rapide car on ne connaît pas les ingrédients qui sont utilisés dans les plats. Je pense que, dans ce genre de restaurants, la nourriture n’est pas de bonne qualité. La consommation de ce type d’aliments peut causer des maladies, comme cela a été montré dans le film documentaire américain « Supersize Me ». C’est vrai qu’il est très facile de manger des hamburgers, des sandwichs ou des frites parce que c’est très bon marché et rapide. Mais à mon avis, il est nécessaire de faire d’autres choix pour être en bonne santé. Marie",
+    "Je suis favorable à la restauration rapide. Je travaille pour une chaîne de restaurants très connue et, selon moi, il est possible d’y manger de façon équilibrée. Les menus proposent des plats complets : il y a des légumes, des salades, du pain, de la viande… C’est le client qui est responsable de ce qu’il consomme. S’il choisit deux sandwichs et beaucoup de ketchup, ce n’est pas un repas sain. De plus, les restaurants sont très propres car il y a beaucoup de normes d’hygiène à respecter, et ce sont aussi des lieux pratiques : il est facile d’y venir avec des enfants ou un groupe d’amis."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 303,
+   "frequence": 2,
+   "theme": "Le végétarisme en Europe",
+   "documents": [
+    "Le végétarisme présente plusieurs avantages importants. Tout d’abord, il favorise la santé : manger des légumes et des fruits réduit les risques de maladies comme les problèmes cardiaques. De plus, le végétarisme aide à protéger l’environnement en diminuant la pollution liée à la production de viande. Enfin, ce choix respecte la vie animale, une valeur partagée par de plus en plus d’Européens.",
+    "Le végétarisme n’est pas adapté à tous. Certaines personnes ont besoin de la viande pour obtenir des nutriments essentiels comme le fer et les protéines. En Europe, les habitudes alimentaires traditionnelles incluent souvent la viande, et il peut être difficile de changer ces pratiques. De plus, suivre un régime végétarien demande parfois plus de temps et de connaissances pour équilibrer les repas, ce qui n’est pas toujours pratique."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 313,
+   "frequence": 2,
+   "theme": "Manger au restaurant ou cuisiner chez soi ?",
+   "documents": [
+    "Témoignage d’Aïcha, qui préfère manger à l’extérieur pour partager des moments conviviaux et éviter de cuisiner.",
+    "Témoignage de Laura, qui préfère cuisiner chez elle pour des raisons financières et de qualité alimentaire."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 343,
+   "frequence": 2,
+   "theme": "Les habitudes alimentaires",
+   "documents": [
+    "De nos jours, les journées passent très vite car nous sommes tout le temps pris par un rythme de vie effréné : travail, enfants, loisirs… Dès lors, beaucoup d’entre nous préfèrent et favorisent des habitudes alimentaires basées essentiellement sur des repas tout faits à emporter ou à consommer sur place. Prenons l’exemple d’Annette, une jeune femme de 28 ans qui se consacre énormément à son travail et qui aime dîner au restaurant tout en passant de bons moments avec ses amis. Cela lui permet de manger sainement sans avoir à passer des heures dans la cuisine après une rude journée de travail. Ce mode de vie lui convient en tant que célibataire, lui permettant de découvrir de nouveaux restaurants bien notés, de faire de nouvelles connaissances, et d’éviter de longues soirées seule devant sa télévision. Et ceci est vrai même pour les plus jeunes.",
+    "Les fast-foods et la restauration en général ont conduit beaucoup d’entre nous à adopter de mauvaises habitudes alimentaires, basées sur des plats rapides, déséquilibrés, et riches en calories et en graisses. Heureusement, certaines familles tiennent encore bon et choisissent de manger chez elles tout en faisant des économies. Prenons l’exemple de Jeanne, une femme mariée de 45 ans qui préfère manger à la maison avec son mari et ses cinq enfants. En cuisinant elle-même, elle sait ce qu’elle met dans son assiette tout en préservant son budget. Cette caissière, qui travaille dans une grande surface, préfère réaliser elle-même ses recettes car, non seulement ses moyens financiers sont limités, mais elle prend également un plaisir fou à cuisiner pour sa famille."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 357,
+   "frequence": 1,
+   "theme": "La restauration rapide : pour ou contre ?",
+   "documents": [
+    "Thomas : Je trouve la restauration rapide très pratique lorsque je suis pressé. Selon moi, les chaînes de fast-food ont fait des efforts pour proposer des options plus saines. J’apprécie particulièrement la possibilité de commander en ligne et de récupérer sa commande rapidement, ce qui me permet de gérer mon temps efficacement pendant mes journées chargées.",
+    "Lina : J’ai eu une expérience déplaisante avec la restauration rapide. J’ai trouvé que les aliments étaient souvent de qualité médiocre et trop gras. De plus, j’ai été déçue par le manque d’options végétariennes et saines dans la plupart des fast-foods. Pour moi, il vaut mieux prendre le temps de préparer un repas maison sain et équilibré."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 16,
+   "categorie": "Alimentation & nutrition",
+   "id": 358,
+   "frequence": 1,
+   "theme": "Cuisinier amateur ou cuisinier professionnel ?",
+   "documents": [
+    "Les cuisiniers amateurs sont le cœur battant de la passion culinaire. Sans formation formelle, ils apportent une authenticité et une spontanéité à la table qui ne peuvent être enseignées. Ils cuisinent par amour, non par profession. Chaque plat est un voyage de découvertes personnelles, une exploration audacieuse des saveurs. Là où certains peuvent voir des lacunes techniques, d’autres voient une liberté créative sans frontières.",
+    "Les cuisiniers professionnels sont les maestros des arts culinaires. Grâce à des années de formation rigoureuse, ils maîtrisent les techniques et les subtilités de la gastronomie. Ils créent des chefs-d’œuvre gastronomiques, élevant la cuisine au rang d’art. Leur discipline et leur dévouement garantissent la cohérence et la perfection. Là où certains peuvent voir une rigueur excessive, d’autres reconnaissent l’excellence et la précision d’un artisan."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 238,
+   "frequence": 15,
+   "theme": "Les devoirs à la maison",
+   "documents": [
+    "Selon des associations de parents d’élèves, les devoirs à la maison sont utiles, car ils permettent aux élèves d’apprendre à organiser leur temps de manière autonome. Pour les parents, les devoirs sont un lien quotidien avec l’école. Même s’il est parfois difficile de suivre les devoirs après une journée de travail fatigante, ils apprécient ce moment partagé avec leurs enfants parce que ceux-ci sont contents que leurs parents s’intéressent à eux. C’est valorisant !",
+    "Nous protestons depuis longtemps contre les devoirs à la maison pour plusieurs raisons. Personne n’a jamais prouvé leur utilité pour améliorer les résultats des élèves. Beaucoup de parents ont peu de temps pour encadrer les devoirs de leurs enfants et certains parents ne savent pas le faire. Quant aux élèves, ceux qui ont réussi les exercices en classe perdent leur temps à les faire à la maison. Ceux qui ne sont pas aidés à la maison ne réussissent toujours pas, ils sont défavorisés. C’est pourquoi nous pensons qu’il faut supprimer les devoirs à la maison."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 307,
+   "frequence": 15,
+   "theme": "La lecture pour les enfants",
+   "documents": [
+    "Avec l’avancée technologique et les produits high-tech qui envahissent de plus en plus notre quotidien, nos enfants oublient la lecture et s’intéressent davantage aux jeux vidéo, aux sports, à la musique… Contrairement à nous, les adultes, dont beaucoup d’entre nous ont lu des milliers de pages, la génération actuelle est toujours occupée par les réseaux sociaux et le gaming ou prend du plaisir à pratiquer du sport qui attire davantage de jeunes grâce aux stars internationales du football, du tennis, de l’athlétisme… alors avec tout ça, pourquoi devons-nous forcer les enfants à lire un bouquin ? Et comme le dit un proverbe, ‘’le goût de la lecture ne peut pas s’imposer’’… il faut laisser l’enfant choisir ce qu’il veut lire et surtout ne pas l’obliger à lire quand il n’a pas envie.",
+    "L’amour de la lecture se transmet de génération en génération bien que, ces dernières années, on ne trouve plus beaucoup de bouquins entre les mains des enfants, laissant la place aux smartphones et aux tablettes. En apprenant à lire régulièrement, l’enfant acquiert le langage plus aisément tout en développant sa capacité d’audition et de concentration. De plus, et pour prendre du plaisir ensemble, les parents peuvent consacrer quotidiennement 10 minutes à leurs enfants pour lire des bouquins ; une activité qui renforcera à coup sûr la complicité parent/enfant."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 287,
+   "frequence": 14,
+   "theme": "Utilisation des nouvelles technologies dans les écoles : pour ou contre ?",
+   "documents": [
+    "Jean : Je suis fermement convaincu que l’intégration des nouvelles technologies dans les écoles est cruciale pour préparer les élèves à un avenir numérique. Je pense que l’usage des tablettes et des ordinateurs stimule non seulement l’engagement des élèves mais enrichit également leur expérience éducative en leur offrant un accès facile à une variété de ressources, encourageant ainsi leur créativité et autonomie.",
+    "Sara : Je suis sceptique quant à l’usage intensif des technologies dans l’enseignement. Je crois que cela peut réduire les interactions humaines essentielles et favoriser une dépendance préoccupante aux écrans. À mon avis, les méthodes d’enseignement traditionnelles et le contact direct entre enseignants et élèves restent indispensables pour un développement équilibré et complet des compétences des jeunes."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 243,
+   "frequence": 12,
+   "theme": "Les cours de langues en ligne",
+   "documents": [
+    "Apprendre une langue en ligne grâce à Internet, c’est possible et cela donne de bons résultats ! Contrairement aux cours classiques, on peut apprendre quand on veut : les cours sont disponibles tout le temps. Cela permet de mieux organiser sa journée. On n’a pas non plus besoin de faire des kilomètres pour aller dans une école de langues. On peut apprendre de son salon, de son bureau ou même d’un café près de chez soi ! Cela permet aussi de faire des économies.",
+    "Cela semble facile d’apprendre une langue en ligne mais ce n’est pas possible pour tout le monde. En effet, il faut avoir une bonne connexion à Internet et un outil numérique adapté (ordinateur, smartphone, tablette) pour apprendre en ligne. De plus, il faut être très autonome pour être capable d’apprendre seul : il est difficile de se mettre au travail chez soi et de rester motivé quand on n’a pas l’aide d’un professeur et de collègues. Dans ces conditions, on peut se décourager et abandonner très vite."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 286,
+   "frequence": 12,
+   "theme": "Les écoles privées ou publiques ?",
+   "documents": [
+    "À la rentrée, le nombre d’élèves inscrits dans des écoles privées a augmenté en France. Le succès des établissements privés n’est pas directement lié aux bons résultats scolaires de leurs élèves. C’est la réputation de ces lieux qui explique un tel enthousiasme. Aux yeux de nombreux parents, les élèves y sont mieux encadrés, mieux surveillés et les professeurs sont plus présents. Les parents sont aussi rassurés parce que les classes sont homogènes : elles accueillent généralement des élèves de milieux sociaux favorisés. En effet, les études dans ces établissements sont payantes, ce qui n’est pas le cas dans les écoles publiques.",
+    "Dans les collèges privés, il y a peu d’élèves de milieux sociaux défavorisés. Comme les études dans ces établissements sont payantes, certaines catégories de population en sont exclues. Ce système qui oppose écoles publiques et écoles privées ne facilite pas la mixité sociale. Ainsi, les élèves du privé ont rarement l’occasion de rencontrer d’autres jeunes issus de milieux sociaux moins favorisés qu’eux et inversement. Ce modèle scolaire reproduit les inégalités sociales et renforce le sentiment d’exclusion de certains jeunes."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 299,
+   "frequence": 12,
+   "theme": "L’uniforme scolaire : pour ou contre ?",
+   "documents": [
+    "Le port de l’uniforme étouffe et écrase la personnalité des garçons. Ils ne peuvent s’habiller comme ils veulent, en aucune circonstance. De l’autre côté de l’échelle (chez les pour) il y a des gens qui préféreraient pour eux-mêmes et leurs enfants, avoir la possibilité de s’exprimer à travers l’habillement, en décidant eux-mêmes ce qu’ils porteront chaque jour. Ainsi, avec un uniforme, les jeunes qui aiment s’exprimer à travers la mode, se démarquer de la foule grâce à un accessoire ou un vêtement particulier, se retrouveront déçus et emprisonnés dans l’uniforme.",
+    "Le port de l’uniforme développe un sentiment d’appartenance à son établissement, et à la communauté des élèves. Il nourrit chez le jeune le sens du collectif et engendre souvent la fierté d’appartenir à son établissement. De plus, il réduit la discrimination basée sur le style ou sur la classe sociale de l’élève. En effet, l’uniforme permet aux parents d’économiser beaucoup d’argent, ce ne sont pas tous les parents qui peuvent payer à leurs enfants de beaux vêtements griffés ou de marques populaires. La mise en place d’un code vestimentaire réduit donc les différences entre les classes sociales."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 308,
+   "frequence": 11,
+   "theme": "Le livre papier ou le livre numérique ?",
+   "documents": [
+    "Depuis plusieurs années maintenant, de nombreux lecteurs ont décidé de remplacer la bibliothèque traditionnelle par des livres numériques. Selon eux, l’avantage est avant tout économique. D’une part, le livre numérique permet d’économiser du papier, d’autre part la version numérique d’un livre est généralement moins chère que la version papier. Les livres numériques ont un autre avantage : ils permettent une ouverture sur le monde pour les personnes en situation de handicap. Certaines options, comme la possibilité d’augmenter la taille des lettres, facilitent la lecture pour les personnes malvoyantes.",
+    "Le livre numérique remplacera-t-il le livre papier ? « Non », répondront la plupart des lecteurs. Le livre papier est un beau support. Quel plaisir de le prêter aux gens qu’on aime ou de l’offrir en glissant un petit mot dedans ! Le livre papier a une histoire, l’odeur du neuf ou de l’ancien… Il transmet beaucoup d’émotions alors que le livre numérique a un côté un peu impersonnel. De plus, les livres numériques demandent de posséder un minimum de connaissances en informatique, ce qui peut être une difficulté pour certaines personnes."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 368,
+   "frequence": 7,
+   "theme": "L’uniforme à l’école : pour ou contre ?",
+   "documents": [
+    "Aujourd’hui, les goûts des enfants sont influencés par la mode et les parents doivent souvent leur acheter de nouveaux vêtements. L’uniforme est une solution à ce problème et permet aux parents d’économiser de l’argent. De plus, les jeunes qui portent un uniforme ont un sentiment fort d’appartenance à leur école et ressentent une certaine fierté. Par ailleurs, une tenue identique pour tous les élèves permet de masquer les différences de classe sociale et la discrimination basée sur le style. Le port de l’uniforme est donc positif pour tout le monde !",
+    "Au Québec, l’uniforme scolaire n’est plus réservé uniquement aux écoles privées : de plus en plus d’écoles publiques font ce choix pour leurs élèves. Mais il représente un problème pour les adolescents qui ne sont pas toujours d’accord avec ce choix. Ils disent souvent que ces uniformes ne sont pas confortables, qu’ils ne sont pas beaux car ils manquent de couleurs et qu’ils tiennent trop chaud en été. De plus, comme tous les élèves de l’école sont habillés de la même manière, les jeunes trouvent que cela ne leur permet pas d’exprimer leur personnalité."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 310,
+   "frequence": 1,
+   "theme": "Les cours de langues en ligne : pour ou contre ?",
+   "documents": [
+    "Avantages des cours en ligne (flexibilité, accessibilité, économies).",
+    "Limites de l’apprentissage en ligne (nécessité de discipline, accès à Internet, manque d’interaction humaine)."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 312,
+   "frequence": 1,
+   "theme": "Le livre papier ou le livre numérique ?",
+   "documents": [
+    "Avantages du livre numérique (économie de papier, accessibilité pour les personnes en situation de handicap, coût réduit).",
+    "Défense du livre papier (plaisir de la lecture traditionnelle, valeur sentimentale, accessibilité pour tous)."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 350,
+   "frequence": 1,
+   "theme": "L’apprentissage à distance : pour ou contre ?",
+   "documents": [
+    "Elle n’a besoin ni de livres ni de cahiers pour réviser. En effet, Elsa, 16 ans, et après une longue journée au lycée, révise ses cours de mathématiques en ligne sur son ordinateur. Elle le fait grâce à des exercices et des vidéos faciles à trouver qu’elle trouve dans un menu contextuel simple à comprendre. Ce programme est géré et validé par un comité scientifique, qui approuve les contenus de toutes les matières, notamment les sciences naturelles, l’informatique,…",
+    "Les cours à distance sont de plus en plus fréquents dans le système éducatif. Mais si l’élève, sachant qu’il est seul devant son ordinateur, a besoin d’une explication ou d’une démonstration, il fait comment ? Certes les cours en ligne sont appuyés par des sections de discussion instantanée et d’appel audio, mais rien ne remplacera une présence en classe, avec des explications claires et nettes fournies par les enseignants et par les camarades si nécessaire."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 364,
+   "frequence": 1,
+   "theme": "La lecture pour les enfants",
+   "documents": [
+    "La lecture pour les enfants est d’une importance capitale dans leur développement. Elle favorise l’acquisition du langage, stimule leur imagination et leur créativité, et contribue à développer leur concentration et leurs compétences cognitives. La lecture offre également aux enfants une ouverture sur le monde qui les entoure, en leur permettant de découvrir de nouveaux univers, des personnages fascinants et des histoires captivantes. Les livres adaptés à leur âge les accompagnent dans leur apprentissage et les aident à comprendre le monde qui les entoure de manière ludique et éducative.",
+    "La lecture pour les enfants peut parfois être perçue comme une activité ennuyeuse ou désuète, en concurrence avec les jeux vidéo et les écrans. Cependant, il est essentiel de rappeler les nombreux avantages de la lecture pour leur développement. Les parents et les éducateurs ont un rôle crucial à jouer pour encourager les enfants à lire et à découvrir le plaisir des livres. Il est important de leur proposer des livres adaptés à leur âge et à leurs centres d’intérêt, et de partager des moments de lecture ensemble. De plus, les bibliothèques et les librairies offrent une grande variété de livres pour enfants, facilitant ainsi l’accès à la lecture et encourageant les enfants à développer le goût de la lecture dès leur plus jeune âge."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 19,
+   "categorie": "Éducation & apprentissage",
+   "id": 376,
+   "frequence": 1,
+   "theme": "Reprendre ses études à l'âge adulte : pour ou contre ?",
+   "documents": [
+    "« J’ai repris mes études à 42 ans après avoir travaillé pendant vingt ans dans le commerce. Cette décision m’a permis d’apprendre un nouveau métier et de retrouver confiance en mes capacités. Mon expérience professionnelle m’aide à mieux comprendre certains cours et je sais pourquoi je suis là. Même si cela demande des efforts, je trouve qu’il n’est jamais trop tard pour se former et faire évoluer sa vie professionnelle. » Nadia, 45 ans",
+    "« Reprendre ses études à l’âge adulte n’est pas une décision facile. Entre le travail, les enfants et les dépenses du quotidien, il reste peu de temps pour suivre des cours et préparer des examens. Réduire son activité professionnelle pour étudier peut aussi fragiliser le budget familial, sans garantie de trouver ensuite un meilleur emploi. Personnellement, je préfère suivre des formations courtes, directement liées à mes besoins, plutôt que de reprendre de longues études. » Julien, 39 ans"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 250,
+   "frequence": 22,
+   "theme": "Les vols à bas prix",
+   "documents": [
+    "Je fais souvent mes voyages avec des compagnies aériennes à bas prix. Les compagnies low-cost mettent à disposition des prix inférieurs à ceux proposés par les compagnies aériennes régulières. Cela me coûte des fois moins cher que de voyager en voiture ou en train. Avec ces tarifs-là, vous vous doutez qu’il y a un hic ; en effet, vous n’aurez droit à aucun service à bord (ni aliments, ni boissons). Je dirais donc que le low-cost n’est surtout pas fait pour les vols long-courriers.",
+    "Récemment, j’ai pris la décision de ne plus voyager avec les compagnies aériennes à bas prix. En effet, j’ai longuement réfléchi afin de prendre ma décision, mais ce choix était évident : des sièges inconfortables, des conditions de travail pénibles et surtout des avions vétustes qui remettent en cause la sécurité ! Dès lors, pour certains voyages, je vais opter pour la voiture ou même le train, ce dernier permet même de découvrir de jolis paysages. Quant aux longs trajets, mieux vaut prendre un vol en compagnie régulière."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 249,
+   "frequence": 20,
+   "theme": "Limitation des voitures dans les centres-villes",
+   "documents": [
+    "Avec des taux de pollution alarmants constatés dans plusieurs endroits dans le monde, plusieurs villes ont réussi leur pari d’interdire la circulation de voitures en zones urbaines. La capitale de la Norvège, Oslo, a récemment opté pour cette solution et s’en félicite, estimant que c’est une décision bénéfique pour tout le monde. Après un certain temps, les accidents diminueront, la dépendance au pétrole baissera et la qualité de l’air sera meilleure.",
+    "Beaucoup de villes se lancent dans des projets d’interdiction de voitures en zone urbaine sans mettre en place les outils et les infrastructures nécessaires pour réussir cette transition. Certes, en diminuant les voitures, on aura moins d’embouteillages, de stress et surtout un air beaucoup moins pollué, mais en contrepartie, il faut prévoir entre autres de gigantesques parkings pour garer les voitures, opter davantage pour le transport en commun (métros et bus) et prévoir des autorisations de circulation pour certains corps de métiers (comme la police, les urgentistes, les livreurs…)."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 239,
+   "frequence": 12,
+   "theme": "La gratuité des transports en commun : pour ou contre ?",
+   "documents": [
+    "Les transports en commun gratuits, c’est une très bonne idée. Cela permet de diminuer le nombre de voitures en ville et d’éviter les bouchons. C’est aussi une bonne mesure pour réduire la pollution et donc les risques de maladies respiratoires. Dans ma ville, il y a des transports en commun gratuits. On observe que les gens utilisent plus souvent les transports publics depuis que la gratuité est en place. Cette mesure a aussi profité aux commerçants : les gens reviennent faire leurs achats dans le centre-ville et vont moins dans les hypermarchés.",
+    "L’idée n’est pas bonne. D’une part, cela coûterait cher aux villes. Or, il me semble que la ville de Toulouse a d’autres problèmes à régler en priorité. Par exemple, il faudrait d’abord réaménager les espaces verts, cela profiterait à tout le monde. D’autre part, il vaudrait mieux réorganiser les transports publics au lieu de les rendre gratuits. Aujourd’hui, les gens préfèrent prendre leur voiture parce que la ville manque de transports publics dans certains quartiers éloignés. Enfin, selon moi, il faut garder les transports publics payants. Les gens respecteront davantage les équipements s’ils participent à leur financement en payant un titre de transport."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 273,
+   "frequence": 10,
+   "theme": "L’art urbain : pour ou contre ?",
+   "documents": [
+    "Grâce à l’art, la curiosité des citadins est attisée dans l’espace urbain. Que ce soit par une peinture ou un spectacle de rue, l’atmosphère éphémère ainsi créée offre une interaction entre des artistes peu connus et un public hétéroclite, parfois peu habitué à côtoyer cette forme d’art. Les villes d’aujourd’hui n’ont plus la même vocation que celles d’hier. Plus qu’un lieu de résidence, la ville se réinvente, s’enrichit de la diversité de sa population, s’agence différemment et s’ouvre sur le monde. Les espaces verts se créent et les murs se parent de couleurs grâce au street art. Cela débouche sur des lieux où la qualité de vie est privilégiée, tout en respectant la nature et l’environnement.",
+    "Mais à une plus large échelle, cela n’est pas aussi évident. Les graffitis peuvent être perçus comme une dégradation de la communauté, une pollution visuelle ou une preuve de la rupture sociale. On les considère comme du vandalisme qui défigure les biens publics. Le débat sur les avantages et les inconvénients des graffitis fait rage parmi les artistes, les législateurs et les membres de la communauté."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 237,
+   "frequence": 9,
+   "theme": "Le grossissement des villes",
+   "documents": [
+    "De nos jours, les villes grossissent toujours plus. Malheureusement, ce phénomène a\nun impact fort sur l’environnement. Car plus une ville grossit, plus elle a des effets\nnégatifs sur la nature et donc, ensuite, sur l’homme. L’effet négatif le plus visible est la\ndéforestation, qui augmente le végétaux qui retiennent le carbone. Donc, quand on les\nsupprime pour construire des bâtiments ou des rues, on supprime des espaces verts\ncapables de retenir des millions de tonnes de carbone.",
+    "Plus de la moitié de l’humanité vit en ville (huit habitants sur dix dans les pays riches) ; la\nvie urbaine est donc le principal enjeu écologique. On entend souvent dire que\nl’organisation actuelle des villes n’est pas écologique, et que le grossissement des villes\nne fait qu’augmenter le problème. Pourtant, il faut se méfier des apparences : les villes\nne sont pas toujours aussi antiécologiques qu’on l’imagine. Par exemple, la\nconsommation d’énergie d’un citadin est moins importante que celle d’un habitant de la\ncampagne."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 316,
+   "frequence": 9,
+   "theme": "Le vélo en ville",
+   "documents": [
+    "Quand on parle de vélo, on pense systématiquement à deux choses : sport et loisir. On oublie souvent que c’est avant tout un mode de déplacement personnel et professionnel. En ville, c’est un moyen de transport rapide et déstressant puisqu’il permet d’éviter les interminables embouteillages aux heures de pointe. Se rendre au travail tout en faisant du sport, histoire de joindre l’utile à l’agréable.",
+    "Avec tous les accidents de la route observés annuellement, sortir son vélo pour se déplacer en ville peut être très dangereux. En effet, avec la densité importante de véhicules, le non-respect du Code de la route et le manque de pistes cyclables, faire du vélo en zone urbaine présente de vrais risques d’accident. De plus, faire du vélo de nos jours, c’est s’exposer à des gaz d’échappement toxiques et nocifs pour la santé humaine (notamment le monoxyde de carbone…)."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 314,
+   "frequence": 8,
+   "theme": "L’utilisation du plastique, pour ou contre ?",
+   "documents": [
+    "Franck soutient l’utilisation limitée du plastique, soulignant son importance dans de nombreux secteurs, notamment les secteurs médical et alimentaire. Pour lui, le plastique est vital pour la conservation des aliments et la stérilisation des équipements médicaux. Il prône une utilisation responsable et le recyclage, mais reconnaît que certains usages du plastique sont indispensables pour la société moderne.",
+    "Amicha s’oppose fermement à l’utilisation du plastique, mettant en avant son impact environnemental dévastateur. Elle soutient que les déchets plastiques polluent les océans et les écosystèmes, causant des dommages irréparables. Amicha milite pour des alternatives écologiques et durables, insistant sur l’urgence de renoncer au plastique pour protéger l’environnement et la santé publique."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 372,
+   "frequence": 6,
+   "theme": "Voyage seul ou voyage accompagné ?",
+   "documents": [
+    "Voyager seul est une expérience riche et singulière qui présente de nombreux attraits. Tout d’abord, cela offre une liberté totale d’organiser son parcours et ses activités selon ses envies sans avoir à se plier aux contraintes d’un groupe. On découvre ainsi les lieux visités à son propre rythme, en prenant tout le temps nécessaire pour s’imprégner pleinement de leur atmosphère unique. Surtout, voyager en solo permet de sortir de sa zone de confort et de faire d’inestimables rencontres avec les populations locales ou d’autres voyageurs, favorisant ainsi l’ouverture d’esprit et l’enrichissement personnel.",
+    "S’il comporte des avantages certains, le voyage en solo n’est pas exempt d’inconvénients que l’on ne saurait négliger. Outre le sentiment de solitude qui peut parfois s’installer, l’absence d’un compagnon de route prive le voyageur d’un soutien précieux en cas d’imprévu ou de situation délicate. De plus, certaines activités comme l’exploration de sites reculés ou de régions au climat rude gagnent à être réalisées en groupe pour des raisons évidentes de sécurité. Enfin, partager ses découvertes et ses émotions avec un proche ou des amis demeure l’un des plaisirs uniques du voyage accompagné."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 349,
+   "frequence": 5,
+   "theme": "L’interdiction des voitures en ville : pour ou contre ?",
+   "documents": [
+    "Le dernier exemple vient d’Oslo, la capitale norvégienne. Une responsable du projet annonce : « Ce sera mieux pour les piétons, les cyclistes, les commerces. Mieux pour tout le monde ». Moins de voitures, c’est la reconquête de la ville par ses habitants. Les bénéfices pour la qualité de l’air et pour l’économie locale seront garantis.",
+    "Il faut réfléchir avant d’interdire les voitures en ville. Il est vrai que l’idée d’une ville sans circulation et beaucoup moins polluée est tentante. Mais la réalisation de cette idée coûte cher. De plus, où se gareront les voitures interdites de circulation au centre-ville ? Il faut aussi bien préciser que les véhicules professionnels que conduisent les policiers, les pompiers, les ambulanciers, les livreurs auront le droit de circuler. Enfin, pour que les habitants puissent se déplacer facilement il faut développer les transports en commun."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 377,
+   "frequence": 3,
+   "theme": "La lutte contre le réchauffement climatique : citoyens ou gouvernements ?",
+   "documents": [
+    "« Pour lutter contre le réchauffement climatique, chacun doit modifier ses habitudes. Prendre moins souvent la voiture, réduire les voyages en avion ou acheter moins de produits neufs sont des gestes à la portée de nombreuses personnes. Même si une action individuelle semble limitée, elle peut avoir un effet lorsqu’elle est adoptée par des millions de citoyens. Nous ne pouvons pas simplement attendre que les gouvernements agissent à notre place. » Émilie, 35 ans",
+    "« On demande beaucoup d’efforts aux citoyens, mais leurs choix dépendent aussi des solutions disponibles. Comment abandonner sa voiture lorsqu’il n’existe aucun transport en commun près de chez soi ? Selon moi, les gouvernements et les grandes entreprises doivent agir en priorité. Développer des transports accessibles, mieux isoler les bâtiments et transformer les modes de production permettrait de réduire les émissions à grande échelle. La bonne volonté individuelle ne suffit pas. » Marc, 48 ans"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 375,
+   "frequence": 2,
+   "theme": "Que pensez-vous du covoiturage pour aller au travail ?",
+   "documents": [
+    "« Depuis quelques mois, je partage mes trajets avec deux personnes qui travaillent près de mon entreprise. Nous répartissons les frais, ce qui me permet de faire des économies. Nos déplacements sont aussi plus agréables, car nous discutons pendant le voyage. En utilisant une seule voiture au lieu de trois, nous contribuons également à limiter la circulation. Pour moi, le covoiturage est une solution intéressante pour les déplacements quotidiens. » Sarah, 34 ans",
+    "« J’ai essayé le covoiturage pour aller au travail, mais j’ai finalement arrêté. Il fallait respecter des horaires fixes et faire des détours pour récupérer les autres passagers. Lorsqu’une personne annulait au dernier moment, toute l’organisation était à revoir. Je ne pouvais plus non plus faire mes courses ou rester plus longtemps au bureau sans prévenir les autres. Je préfère donc garder mon indépendance, même si cela me coûte davantage. » Thomas, 42 ans"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 311,
+   "frequence": 1,
+   "theme": "L’utilisation du plastique : pour ou contre ?",
+   "documents": [
+    "Impact environnemental négatif du plastique (pollution des océans, impact sur la faune et la santé humaine).",
+    "Importance du plastique dans le domaine médical (dispositifs essentiels pour la santé, prévention des infections)."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 21,
+   "categorie": "Transport & environnement",
+   "id": 324,
+   "frequence": 1,
+   "theme": "L’impact du plastique : entre pollution et utilité",
+   "documents": [
+    "Chaque année, des millions de tonnes de plastiques sont déversées dans les océans, où elles s’accumulent et se fragmentent en petits morceaux. Ces déchets plastiques ont des effets désastreux sur la faune et la flore marines, qui les ingèrent. Les plastiques menacent ainsi la santé des écosystèmes marins, mais aussi la nôtre, car ils peuvent remonter dans la chaîne alimentaire. Il est urgent de réduire notre consommation de plastiques et de les éliminer à la source, avant qu’ils n’atteignent les océans.",
+    "Le plastique est un matériau indispensable dans le domaine de la santé. Il permet de fabriquer des dispositifs médicaux, tels que des seringues, des cathéters, des prothèses, des implants, des pansements, etc. Ces dispositifs sont souvent jetables, résistants, et adaptés aux besoins des patients. Le plastique contribue ainsi à la prévention des infections, à la réduction des douleurs, à l’amélioration de la qualité de vie, et à la sauvegarde de nombreuses vies. Il est donc un allié de la médecine, qui apporte des solutions innovantes et efficaces."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 268,
+   "frequence": 31,
+   "theme": "Vivre en colocation : pour ou contre ?",
+   "documents": [
+    "La vie en colocation offre de nombreux avantages. Partager un logement avec d’autres personnes permet de réduire les dépenses, que ce soit le loyer, les factures ou les frais généraux. De plus, cela favorise les interactions sociales et les échanges culturels. Vivre avec des colocataires permet de rencontrer des individus de différents horizons, de nouer des amitiés et de partager des expériences enrichissantes.",
+    "La colocation peut cependant présenter des défis. Les différences de personnalité et de mode de vie entre les colocataires peuvent entraîner des tensions. La gestion des responsabilités et des tâches ménagères peut également être source de conflits. De plus, la colocation peut limiter l’intimité et l’espace personnel. Il est important d’établir une communication ouverte et respectueuse, ainsi que des règles de vie commune, pour favoriser une cohabitation harmonieuse."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 233,
+   "frequence": 14,
+   "theme": "L’aide aux personnes pauvres",
+   "documents": [
+    "Christine, 56 ans : Tous les ans, en hiver, je donne un peu de mon temps et de mon argent pour aider les personnes qui vivent dans la rue et ont froid. Pour moi, c’est important de se soucier de ceux qui sont dans le besoin. Je trouve très important de donner quelques dollars à ces personnes ou aux associations qui peuvent les aider. Et puis, cette action me donne l’impression d’être utile, au moins une fois dans l’année ! C’est un geste de solidarité qui est à la portée de tout le monde.",
+    "Pierre, 65 ans :\nPlutôt que de donner de l’argent à des personnes pauvres, il vaudrait mieux revoir notre mode de vie. C’est pourquoi je préfère m’engager au quotidien dans une association de mon quartier, où je suis bénévole. Les sans domicile fixe ont besoin d’un logement et d’un travail et pas seulement d’argent. Il faut les aider à devenir autonomes. C’est le but d’organismes qui aident ceux qui sont dans la rue à trouver un emploi. Donner de l’argent est un acte inutile qui sert seulement à apaiser notre conscience."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 241,
+   "frequence": 11,
+   "theme": "La vie à la campagne : pour ou contre ?",
+   "documents": [
+    "À mon avis, vivre en ville offre de nombreuses possibilités de divertissement. Il est facile d’aller au cinéma, de déjeuner dans un restaurant ou encore de faire du shopping. Tout est à proximité, ce qui évite de parcourir de longues distances pour se distraire. Il suffit de marcher un peu ou de prendre un taxi si le trajet est plus long. De plus, la ville propose une grande diversité d’événements culturels : musées, théâtres, opéras… Il y en a pour tous les goûts !",
+    "Dernièrement, j’ai décidé de quitter la ville pour vivre à la campagne, car j’avais besoin de me rapprocher de la nature et de profiter du calme. Désormais, au lieu de fréquenter quotidiennement les bars ou les restaurants, j’invite des amis à boire un verre sur la terrasse de ma maison ou j’organise de temps en temps un barbecue dans mon jardin. Un autre élément important a motivé ma décision : le coût du logement. Les prix des habitations sont bien plus abordables à la campagne qu’en ville."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 263,
+   "frequence": 8,
+   "theme": "Les maisons de retraite, pour ou contre ?",
+   "documents": [
+    "Les maisons de retraite sont une bonne solution pour les personnes âgées. Elles y reçoivent des soins adaptés et sont entourées de professionnels. De plus, elles peuvent participer à des activités qui les aident à rester socialement actives, ce qui évite l’isolement. Dans certains cas, c’est mieux que de rester seules à la maison.",
+    "Les maisons de retraite peuvent éloigner les personnes âgées de leur famille et créer un sentiment d’abandon. De plus, les conditions de vie ne sont pas toujours idéales et il arrive que certains établissements manquent de personnel qualifié. Je crois que le soutien à domicile est une meilleure option pour vieillir en famille."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 284,
+   "frequence": 8,
+   "theme": "Caméras de surveillance : pour ou contre ?",
+   "documents": [
+    "De nos jours, il y a de plus en plus de caméras de surveillance dans les villes. La vidéosurveillance est appréciée par les Français car cela leur donne un sentiment de sécurité. D’après un sondage, 75 % d’entre eux sont pour le développement de la vidéosurveillance.\nIls seraient d’accord pour être filmés, mais seulement dans l’espace public : la rue, les magasins ou encore les transports. Cependant,\nils refusent d’être surveillés par leur employeur. En France, peu de caméras de vidéosurveillance sont installées sur le lieu de travail.",
+    "Certaines enquêtes montrent que la vidéosurveillance coûte cher et que ses résultats sont insuffisants. D’une part, la présence des caméras est facile à remarquer. Par conséquent, la vidéosurveillance est inutile pour éviter les vols, la consommation de drogue et la violence dans les villes. D’autre part, l’utilisation de la vidéosurveillance demande beaucoup de personnel. Une étude allemande montre que sept personnes par caméra sont nécessaires pour analyser les informations."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 370,
+   "frequence": 6,
+   "theme": "Que pensez-vous des maisons de retraite ?",
+   "documents": [
+    "J’habite dans un pays où il y a très peu de maisons de retraite. Ici, quand une personne âgée ne peut plus être autonome, elle habite avec les générations plus jeunes, et dans l’ensemble, cela ne pose pas de problèmes majeurs. Il nous paraît étrange de confier nos parents ou grands-parents à des personnes qu’ils ne connaissent pas.",
+    "Beaucoup de gens critiquent les maisons de retraite, pourtant c’est une bonne solution d’accueil pour les personnes âgées ! D’abord, pour lutter contre l’isolement puisqu’elles sont entourées de personnes de leur âge à la maison de retraite. Ensuite, pour les soins et les services médicaux offerts dans ce type d’établissement. Enfin, parce que c’est pratique et rassurant pour leurs enfants et petits-enfants. Malheureusement, ce type de logement reste encore trop cher pour certains."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 304,
+   "frequence": 5,
+   "theme": "L’organisation des événements sportifs",
+   "documents": [
+    "L’État devrait organiser de grands événements sportifs comme les Jeux Olympiques, la Coupe du Monde ou la Coupe d’Afrique. Ces compétitions sont des occasions uniques de mettre en valeur notre culture et d’attirer l’attention du monde entier. Elles favorisent aussi l’économie en créant des emplois et en modernisant les infrastructures, ce qui profite à long terme à toute la population.",
+    "Il faut dire que ces grands événements sportifs représentent des dépenses considérables pour l’État. Au lieu d’investir dans des compétitions coûteuses, je pense que les fonds publics devraient être prioritairement alloués à des secteurs essentiels comme la santé et l’éducation. De plus, de nombreux pays ayant accueilli ces événements se sont retrouvés endettés, sans bénéfices réels pour leurs citoyens."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 301,
+   "frequence": 4,
+   "theme": "Vivre en colocation : bonne ou mauvaise idée ?",
+   "documents": [
+    "Vivre en colocation aide à créer des liens d’amitié. Emménager avec un ami ou même avec une personne totalement nouvelle, avec qui on s’entend à merveille, offre la possibilité de rentrer le soir en sachant qu’on va rire, passer un bon moment et partager les repas : vous, votre télé et votre pizza. En plus, cela permet de partager les tâches ménagères et de profiter des talents de vos colocataires bricoleurs ou cuisiniers.",
+    "Vivre en colocation est bien différent de vivre avec ses parents, frères et sœurs. Les rythmes de vie, les personnalités et les priorités peuvent être très variés. Partager une colocation avec la mauvaise personne peut rapidement transformer cette expérience en cauchemar. Le non-respect des tâches ménagères ou des espaces privés fait partie des principales sources de conflits. De plus, le bruit est un autre facteur de gêne. Par exemple, un colocataire passionné de jeux vidéo peut faire du bruit jusqu’à 4 heures du matin."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 335,
+   "frequence": 4,
+   "theme": "Les salaires des sportifs professionnels : justifiés ou excessifs ?",
+   "documents": [
+    "Grâce, entre autres, aux contrats publicitaires signés avec les grandes marques sportives, des stars connues dans certaines disciplines comme le football, le tennis ou le basketball perçoivent, annuellement, plusieurs dizaines de millions d’euros. Une question se pose : ces rémunérations sont-elles compatibles avec les valeurs fondamentales de ces sports ? Les passionnés de sport, en général, se posent fréquemment cette question, surtout dans un contexte où le chômage et la crise économique sont des sujets d’actualité.",
+    "Lorsqu’on analyse de près les salaires des sportifs professionnels, on a vite le tournis. Ce sujet a toujours alimenté les débats dans l’opinion publique. Ceux qui défendent ces salaires estiment que, vu leur talent et la brièveté de leur carrière, ces rémunérations sont largement méritées. C’est ce qu’affirme l’ancienne star de Liverpool et du Real Madrid, Michael Owen, en soulignant qu’un joueur professionnel fait rêver ses fans, le comparant ainsi à une star de la chanson qui gagne aussi beaucoup d’argent en se produisant devant des milliers de spectateurs."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 321,
+   "frequence": 3,
+   "theme": "Location courte durée",
+   "documents": [
+    "La location courte durée offre flexibilité et commodité pour les voyageurs. Elle permet de louer un logement pour une période de temps limitée, que ce soit pour des vacances ou un déplacement professionnel. Cela permet aux voyageurs de profiter d’un hébergement confortable avec des équipements adaptés à leurs besoins, tout en évitant les engagements à long terme.",
+    "La location courte durée peut parfois être coûteuse, en particulier dans les zones touristiques. De plus, la disponibilité peut être limitée, surtout pendant les périodes de forte demande. Il est donc important de planifier et de réserver à l’avance pour obtenir les meilleurs résultats."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 380,
+   "frequence": 2,
+   "theme": "Le logement intergénérationnel : pour ou contre ?",
+   "documents": [
+    "Avis 1 : « J’habite chez une femme âgée depuis un an. J’ai une chambre avec sanitaires privés pour 200 euros par mois seulement, en centre-ville. En échange, je la conduis en voiture à ses activités (chorale, aquagym…), je l’aide pour les courses et j’entretiens le jardin. Sur le plan humain, c’est une très belle expérience : nous partageons nos repas et je ne me sens jamais seul. »",
+    "Avis 2 : « Ça fait 3 mois que j’habite un logement intergénérationnel. Au début, j’ai été ravie, c’est vrai qu’il y a des avantages (le logement n’est pas cher et souvent de bonne qualité). Mais très vite j’ai eu du mal à le supporter. J’habite avec une femme âgée qui perd la mémoire et qui n’est plus capable de tenir la maison propre. Sa famille, qui n’habite pas dans la région, me demande beaucoup de services comme faire le ménage ou la cuisine. Et je n’ai plus assez de temps pour mes études. »"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 20,
+   "categorie": "Société & vivre-ensemble",
+   "id": 378,
+   "frequence": 1,
+   "theme": "La colocation à l'âge adulte : pour ou contre ?",
+   "documents": [
+    "Vivre avec d’autres personnes demande d’avoir une bonne entente et de respecter certaines règles. Il n’est pas toujours possible d’écouter sa musique préférée à volume élevé, d’inviter tous ses amis pour faire la fête ou de laisser de la vaisselle sale dans la cuisine. Chaque individu a des habitudes susceptibles d’irriter les autres. C’est pourquoi il est essentiel d’établir des règles de vie en communauté et de les respecter mutuellement. Il est important de communiquer avec ses colocataires chaque fois qu’un problème survient. L’organisation et la discussion sont les clés d’une colocation réussie ou non.",
+    "Être adulte et vivre en colocation ? C’est un choix qui permet d’accéder facilement à un logement plus spacieux et économique. Il est vrai que vous n’aurez qu’une chambre pour vous et que vous devrez partager la cuisine, le salon et la salle de bain. Toutefois, une colocation peut inclure une maison avec jardin ou un grand appartement en centre-ville ! De plus, en partageant le loyer et les charges avec vos colocataires, vous réduirez considérablement vos dépenses par rapport à un appartement individuel. Alors que vous n’aurez qu’une chambre pour vous et que vous devrez partager les espaces communs, une colocation offre des opportunités de logements bien plus abordables."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 254,
+   "frequence": 22,
+   "theme": "Le travail : favorable ou défavorable ?",
+   "documents": [
+    "Le travail est au centre de notre vie. Dès l’enfance, on entend souvent la question : «Qu’est-ce que tu veux faire quand tu seras grand ? ». Le travail devrait être synonyme de réussite et de satisfaction, mais il est trop souvent synonyme de fatigue et d’emprisonnement. Aujourd’hui, beaucoup pensent que l’on ne passe pas assez de temps avec sa famille, ses amis. Il est urgent de revoir la place occupée par le travail dans notre société. Certains pensent que travailler moins permettrait d’avoir plus de temps libre pour mieux vivre.",
+    "Certaines personnes ont décidé d’arrêter de travailler pour changer de mode de vie. Pourtant, aujourd’hui, travailler, c’est exister. La question : «Qu’est-ce que tu fais dans la vie ?» revient souvent lors d’une première rencontre. Elle prouve que l’emploi fait partie de notre identité. D’après le spécialiste Jean-Daniel Remond, la vie en entreprise est très importante. Les contacts quotidiens, les réseaux, les amitiés, l’impression d’être utile, mais aussi les difficultés, tout cela contribue à construire notre personnalité et notre identité."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 255,
+   "frequence": 12,
+   "theme": "Égalité homme/femme en milieu de travail",
+   "documents": [
+    "Certains postes sont majoritairement occupés par des hommes. Au Québec, l’égalité entre les femmes et les hommes est respectée, les femmes peuvent exercer les métiers réservés aux hommes tels que les postes de direction.",
+    "Malgré les efforts pour imposer la parité à tous les postes dans les entreprises et les collectivités, il y a, dans les faits, des métiers où les femmes sont largement majoritaires tels que : les sages-femmes. De plus, les femmes ne doivent pas faire les métiers d’homme, car elles doivent prendre soin de leurs enfants."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 270,
+   "frequence": 11,
+   "theme": "Les relations amicales au travail",
+   "documents": [
+    "Les amitiés entre collègues au travail peuvent être extrêmement bénéfiques. Elles favorisent un climat de travail agréable et une ambiance positive au sein de l’équipe. Avoir des amis parmi ses collègues permet de renforcer les liens professionnels et de créer un sentiment de camaraderie. Cela peut contribuer à une meilleure communication, une collaboration plus étroite et une résolution plus efficace des problèmes. De plus, partager des moments de convivialité en dehors du travail, comme des déjeuners ou des activités après le bureau, peut renforcer les liens et créer une dynamique de groupe solide.",
+    "Il est important de trouver un équilibre entre amitié et professionnalisme au travail. Les amitiés excessivement proches peuvent parfois créer des tensions ou des conflits lorsque des décisions professionnelles doivent être prises. De plus, les amitiés exclusives entre certains collègues peuvent exclure les autres membres de l’équipe, ce qui peut nuire à la cohésion et à la collaboration. Il est essentiel de maintenir des limites claires et de veiller à ce que les amitiés ne compromettent pas le professionnalisme, la hiérarchie ou la productivité au sein de l’organisation."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 232,
+   "frequence": 9,
+   "theme": "Photo sur le CV : pour ou contre ?",
+   "documents": [
+    "Aujourd’hui, certains candidats mettent une photo sur leur CV, d’autres non. Il faudrait interdire les photos sur les CV pour éviter les discriminations et les injustices. Selon une étude menée par des spécialistes de l’emploi, cette pratique est inutile. L’étude révèle que les employeurs prêtent plus attention à l’expérience professionnelle (32%) et aux diplômes (15%) qu’à l’apparence physique. Seulement 2% des employeurs commencent la lecture d’un CV par la photo. C’est une statistique surprenante, surtout quand on connaît l’importance que certaines personnes accordent à leur apparence physique.",
+    "La question de la photo sur le CV divise les employeurs. Pour certains, la photo permet de mieux se représenter la personne avant de la rencontrer. De plus, une photo peut aider à se souvenir d’un candidat lorsqu’un grand nombre de CV sont reçus. Pour d’autres, cela dépend du poste : pour des métiers d’accueil, par exemple, il peut être pertinent d’inclure une photo. Cependant, elle doit toujours être professionnelle pour donner une impression positive."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 281,
+   "frequence": 9,
+   "theme": "La sieste au travail",
+   "documents": [
+    "La sieste au travail peut avoir de nombreux avantages pour les employés et les entreprises. En permettant aux travailleurs de faire une petite sieste, cela peut aider à augmenter leur productivité et à améliorer leur santé et leur bien-être. Les siestes courtes peuvent aider à améliorer la vigilance et la concentration, réduire les niveaux de stress et améliorer l’humeur. En outre, la pratique de la sieste peut aider à réduire les coûts pour les employeurs en diminuant les coûts liés à la fatigue et aux accidents du travail. Il est donc important pour les entreprises de considérer les avantages potentiels de la sieste au travail et d’envisager d’offrir cette option à leur personnel.",
+    "Malgré les nombreux avantages de la sieste au travail, il peut être difficile pour toutes les entreprises de mettre en place des lits et des salles dédiées à cette pratique. Cela peut être dû à des contraintes financières ou logistiques, ou encore à des politiques de travail strictes qui ne permettent pas aux employés de faire des siestes pendant les heures de travail. En outre, certains travailleurs peuvent ne pas se sentir à l’aise de faire une sieste au travail, ce qui peut limiter l’adoption de cette pratique. Il est donc important pour les entreprises de considérer les avantages et les limites de la sieste au travail et de trouver des solutions créatives pour permettre à leurs employés de se reposer et de se régénérer pendant la journée de travail."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 244,
+   "frequence": 8,
+   "theme": "Les animaux de compagnie au travail",
+   "documents": [
+    "Venir au bureau avec son animal de compagnie, c’est à la mode. L’intérêt de cette présence ? C’est simple : diminuer le stress des employés. La présence d’un chien ou d’un chat change l’ambiance générale d’une entreprise : elle réduit les tensions entre collègues, ce qui n’est pas négligeable car chaque année, l’État français dépense entre 2 et 3 milliards d’euros pour soigner les salariés malades du stress. Selon une enquête, un quart des employés pensent aussi que la présence des animaux permet d’être plus motivé au travail. (D’après challenges.fr)",
+    "« Dans l’entreprise où je travaille, les employés sont autorisés à venir avec leur animal de compagnie, chat ou chien. Personnellement, cela me dérange. Je ne suis pas très à l’aise avec les animaux, qui peuvent avoir des comportements imprévisibles. D’autre part, je trouve que cela peut poser des problèmes de santé. Que faire si un employé est allergique aux chats ? Sera-t-il obligé de rester enfermé dans son bureau ? Et puis c’est aussi une source de distraction. Mes collègues et moi ne serons pas plus productifs grâce à un chien ou un chat ! » — Iris, 34 ans"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 257,
+   "frequence": 6,
+   "theme": "Le bien-être au travail",
+   "documents": [
+    "Nous avons installé, dans votre entreprise, des bureaux réglables qui montent et descendent, ceci pour permettre aux employés de choisir la position qui leur convient le mieux pour travailler. Les employés sont satisfaits et disent qu’ils sont plus productifs et plus efficaces lors des négociations au téléphone, par exemple. Même le climat social est plus convivial et la communication verbale entre collègues s’est renforcée. « Lorie, responsable ».",
+    "De nos jours, les entreprises veulent toujours plus de productivité et d’efficacité, et les employés passent plus de temps sur les lieux de travail. Les entreprises cherchent toujours des moyens ou astuces pour convaincre leurs employés de travailler plus et qu’elles pensent à leur santé. Moi, ce qui m’importe, c’est de faire mon job sur mon temps de travail réel sans être obligé de faire des rallonges en heures supplémentaires. « Florian, ingénieur »."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 276,
+   "frequence": 5,
+   "theme": "La réduction du temps de travail",
+   "documents": [
+    "La réduction du temps de travail permet aux employés de mieux équilibrer leur vie professionnelle et personnelle. En travaillant moins, ils peuvent consacrer plus de temps à leur famille, à leurs loisirs et à leur santé. Cela peut également augmenter leur satisfaction au travail et réduire le stress, améliorant ainsi leur productivité globale.",
+    "La réduction du temps de travail peut bénéficier aux entreprises en diminuant l’absentéisme et en améliorant la rétention des employés. Avec des horaires plus flexibles, les employés sont souvent plus motivés et engagés. Cependant, cela nécessite une bonne organisation et une adaptation des processus pour maintenir l’efficacité et répondre aux besoins de l’entreprise."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 298,
+   "frequence": 4,
+   "theme": "Le travail : favorable ou défavorable ?",
+   "documents": [
+    "Opinion 1 : Stéphane, entrepreneur\n« Je suis convaincu que le travail est absolument favorable pour l’individu et la société. Le travail permet non seulement d’assurer son propre moyen de subsistance, mais également de contribuer au développement économique de la société. De plus, il favorise l’autonomie et la confiance en soi, encourage le sens des responsabilités et offre une opportunité d’épanouissement personnel et professionnel. Il peut même aider à forger notre identité et notre place dans la société. »",
+    "Opinion 2 : Laura, sociologue\n« Le travail, dans sa forme actuelle, peut avoir des aspects défavorables. Dans de nombreux cas, le travail est associé à un stress intense, à des horaires rigides et à un déséquilibre entre la vie professionnelle et la vie privée. Il peut être une source d’épuisement professionnel, surtout lorsque la charge de travail est excessive et que la reconnaissance est faible. De plus, certaines formes de travail peuvent être aliénantes, lorsque les travailleurs ne se sentent pas impliqués ou valorisés dans ce qu’ils font. Il est donc essentiel de repenser nos rapports au travail pour en faire une expérience plus équilibrée et enrichissante. »"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 331,
+   "frequence": 1,
+   "theme": "La réduction du temps de travail : avantages et inconvénients",
+   "documents": [
+    "Maman d’une petite fille, Anna témoigne :\n« Lorsque je travaillais 5 jours par semaine, j’utilisais mon temps de repos pour faire des tâches ménagères : rangement, nettoyage, lessives, etc. Je devais aussi faire les courses le samedi, au moment où il y a le plus de monde ! Maintenant, j’ai plus de temps libre. Je profite de ma fille et je peux faire des activités qui me plaisent. Je ne voudrais pas travailler de nouveau 5 jours par semaine. »",
+    "Jack, 45 ans, donne son avis :\n« La réduction du temps de travail hebdomadaire n’est pas une bonne idée. La quantité de travail ne diminue pas, et le nombre de réunions non plus. On doit donc tout faire plus vite ! Selon moi, cette organisation du temps de travail est beaucoup plus fatigante. La réduction du temps de travail peut avoir des conséquences très négatives. »"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 17,
+   "categorie": "Travail & vie professionnelle",
+   "id": 359,
+   "frequence": 1,
+   "theme": "Le bien-être au travail",
+   "documents": [
+    "Nelson : Je travaille depuis 5 ans dans une grande entreprise technologique. Pour moi, le bien-être au travail rime avec flexibilité. Grâce au télétravail et aux horaires ajustables, je ressens un équilibre entre ma vie professionnelle et personnelle. Cependant, je souligne l’importance d’espaces de détente au bureau pour les moments où je m’y trouve.",
+    "Fabrice : Je suis cadre dans une PME, j’associe bien-être au travail à la reconnaissance. Les retours positifs, un management bienveillant et les formations continues ont un impact profond sur ma motivation. Toutefois, je déplore l’absence d’initiatives pour la santé mentale, suggérant que des ateliers de méditation ou des conseils psychologiques pourraient être bénéfiques."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 18,
+   "categorie": "Enfants & éducation parentale",
+   "id": 248,
+   "frequence": 22,
+   "theme": "Les animaux de compagnie pour les enfants, pour ou contre ?",
+   "documents": [
+    "Offrir un animal de compagnie à un enfant présente de nombreux avantages, comme le soulignent beaucoup de psychologues. Pour des enfants qui n’ont pas de frères ni de sœurs, l’animal est un compagnon qui leur évitera la solitude. Grâce à lui, un enfant prendra confiance en lui et il apprendra vite qu’un animal est un être vivant qui a besoin d’attention et de respect. En sa présence, l’enfant se sentira en sécurité et pourra agir de manière autonome, sans l’aide de ses parents.",
+    "Beaucoup d’enfants demandent, un jour ou l’autre, un animal à leurs parents, le plus souvent un chien ou un chat. Mais même si vous avez envie de faire plaisir à votre enfant, il vaut mieux réfléchir sérieusement avant d’acheter un animal domestique. L’animal devient un nouveau membre de la famille et représente un engagement sur de nombreuses années. Or, avoir un animal coûte souvent très cher, et c’est une grande responsabilité. On ne peut pas le traiter comme un jouet que l’on met à la poubelle quand l’enfant s’en désintéresse."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 18,
+   "categorie": "Enfants & éducation parentale",
+   "id": 275,
+   "frequence": 21,
+   "theme": "Les vêtements de grandes marques",
+   "documents": [
+    "Les vêtements de marques sont très importants pour les enfants et les adolescents. C’est un moyen de s’exprimer et de se rattacher à un groupe social. Cette attirance pour les marques est très présente chez les adolescents qui se cherchent et montrent leurs personnalités. Les enfants aiment également porter des vêtements de marques avec des images des dessins animés qu’ils regardent ou des logos qu’ils apprécient.",
+    "Les enfants grandissent très vite et les vêtements sont portés pendant une courte période. Ainsi, les vêtements deviennent rapidement trop petits.\nMais il y a aussi le fait que les enfants usent assez rapidement les vêtements en jouant à l’extérieur avec les copains, en s’amusant dans l’herbe ou à l’aire de jeux. Les habits sont très vite sales ou troués."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 18,
+   "categorie": "Enfants & éducation parentale",
+   "id": 277,
+   "frequence": 17,
+   "theme": "Les caméras de surveillance à l’école : pour ou contre ?",
+   "documents": [
+    "Dans l’école où j’enseigne à Montréal, les caméras de surveillance sont omniprésentes. Leur présence permet de dissuader les élèves de commettre des actes de violence. Les enseignants, les parents et la majorité des élèves les acceptent volontiers, car ils se sentent rassurés quant à la sécurité des enfants et que cela permet aux enseignants de travailler dans de bonnes conditions. Toutefois, certains élèves considèrent que cela porte atteinte à leur vie privée.",
+    "Je suis opposé à l’installation des caméras de surveillance dans nos écoles à Montréal. Les résultats obtenus dans les pays où ce système est utilisé ne sont pas convaincants. Les personnes mal intentionnées peuvent facilement contourner les caméras, qui sont très visibles. Les problèmes de discipline dans une école peuvent être résolus en améliorant la communication entre les enseignants, l’administration et les élèves. Il est également nécessaire de faire respecter et expliquer les règles de l’école par tous, plutôt que de recourir aux caméras."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 18,
+   "categorie": "Enfants & éducation parentale",
+   "id": 258,
+   "frequence": 15,
+   "theme": "L’utilisation des distributeurs automatiques au sein des établissements scolaires, pour ou contre ?",
+   "documents": [
+    "Opinion 1 : “Je suis en faveur des distributeurs de boissons dans les lycées. Premièrement, ils offrent une commodité supplémentaire pour les élèves, notamment pour ceux qui n’ont pas le temps de passer à la cafétéria pendant les pauses. Deuxièmement, s’ils sont bien gérés, ces distributeurs peuvent offrir une gamme de boissons saines, comme de l’eau, du jus de fruits pur et des boissons aux fruits sans sucre ajouté. Ces distributeurs peuvent être une source de revenus supplémentaire pour l’école, qui peut être réinvestie dans l’amélioration des infrastructures ou des programmes scolaires.”",
+    "Opinion 2 : “Je suis contre l’installation de distributeurs de boissons dans les lycées. Ma principale préoccupation est liée à la santé des élèves. Malheureusement, beaucoup de ces distributeurs sont remplis de boissons sucrées et de sodas qui contribuent à l’obésité infantile et à d’autres problèmes de santé comme le diabète. Même les jus de fruits, qui peuvent sembler sains, contiennent souvent beaucoup de sucre. Les écoles devraient être des lieux qui encouragent des habitudes alimentaires saines et je crains que la présence de ces distributeurs n’encourage une consommation excessive de boissons sucrées.”"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 18,
+   "categorie": "Enfants & éducation parentale",
+   "id": 252,
+   "frequence": 12,
+   "theme": "La sévérité des parents envers les enfants",
+   "documents": [
+    "Je vais bientôt avoir 22 ans et j’habite toujours chez mes parents. Mon père et ma mère restent autoritaires avec moi, même si je suis majeure. Quand j’étais mineure, je n’avais pas le droit de dormir dehors, ni même de dépasser 21h lorsque je sortais avec des amies. Maintenant, peu de choses ont changé ; certes, j’ai le droit de veiller plus tard la nuit, mais ma mère ne cesse de m’appeler sur mon téléphone portable jusqu’à ce que je sois de retour.",
+    "Les parents craignent parfois d’être trop sévères avec leurs enfants. Ils craignent, qu’à cause d’un excès d’autorité, leurs enfants ne s’épanouissent pas et manquent plus tard de personnalité. Même si les parents acceptent, par amour, tout ce que leurs enfants demandent, cela pourrait avoir des effets négatifs lorsqu’ils passent à l’âge adulte. En effet, pour vivre en communauté, il y a certaines règles à respecter."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 18,
+   "categorie": "Enfants & éducation parentale",
+   "id": 278,
+   "frequence": 7,
+   "theme": "L’influence de la publicité sur les enfants : pour ou contre ?",
+   "documents": [
+    "Une étude a révélé que les enfants sont constamment exposés à de nombreuses publicités, que ce soit à la télévision, dans les magazines ou sur Internet, et ce, dans des endroits vulnérables à l’influence publicitaire. Les enfants sont particulièrement ciblés par des publicités pour des produits alimentaires peu sains, des jouets, des jeux vidéo et autres produits, ce qui peut influencer leurs choix de consommation et leurs demandes envers leurs parents.",
+    "Un article de recherche publié dans une revue scientifique souligne que les enfants ont des capacités cognitives limitées pour comprendre et interpréter les messages publicitaires, et qu’ils ne sont généralement pas conscients du caractère persuasif de la publicité. Toutefois, d’autres facteurs tels que l’éducation parentale, les influences sociales et culturelles ont un rôle plus important dans les choix de consommation des enfants que la publicité elle-même."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 18,
+   "categorie": "Enfants & éducation parentale",
+   "id": 337,
+   "frequence": 5,
+   "theme": "Les nouvelles technologies pour les enfants",
+   "documents": [
+    "Les enfants de l’école primaire peuvent utiliser la technologie pour trouver des vidéos sur les sujets qu’ils ont étudiés à l’école ou pour jouer à des jeux qui amélioreront leur aisance en mathématiques, leur compréhension de la lecture ou leurs compétences en dactylographie.",
+    "Les nouvelles technologies encouragent les enfants à être sédentaires. C’est une préoccupation majeure pour les parents. Cela ne mène à aucun jeu libre créatif, à aucune interaction sociale face à face, ni à aucun effort physique ! Pourquoi ne pas essayer certaines de ces activités amusantes pour encourager vos enfants à ranger leurs appareils ?"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 18,
+   "categorie": "Enfants & éducation parentale",
+   "id": 315,
+   "frequence": 4,
+   "theme": "L’école à domicile, pour ou contre ?",
+   "documents": [
+    "Les raisons qui poussent les parents à opter pour la scolarisation à domicile sont nombreuses. Elle donne la possibilité d’adopter une pédagogie plus individualisée. On peut passer plus de temps sur les points sur lesquels l’enfant bute ou lui proposer, à l’occasion, des jeux éducatifs. L’enfant gère son apprentissage à son rythme, il creuse les sujets qui le passionnent et ne subit pas la pression des autres élèves qui peuvent avancer plus ou moins vite que lui. Autre avantage de l’instruction en famille : une évolution différente. Avec l’école à la maison, pas de notes qui peuvent parfois être décourageantes, mais un contrôle continu des connaissances, pas de stress dû aux évaluations et aux devoirs.",
+    "Le choix de la scolarisation à domicile représente un véritable défi et donc, quelques inconvénients sont à prendre en compte avant de se lancer. La scolarisation à domicile nécessite beaucoup de temps, une bonne organisation et elle a aussi un coût. Tout le matériel, les livres, les manuels et les sorties sont à la charge des familles, et l’un des deux parents est souvent amené à mettre entre parenthèses son emploi. Au total, l’école à domicile coûte généralement plus cher qu’une scolarisation dans le public. De plus, l’enfant ne côtoie pas de camarades au quotidien, car l’école à domicile ne permet pas à l’enfant d’entrer en interaction avec d’autres enfants comme il le ferait dans un cadre scolaire classique."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 18,
+   "categorie": "Enfants & éducation parentale",
+   "id": 326,
+   "frequence": 2,
+   "theme": "La sévérité des parents envers leurs enfants : approches divergentes",
+   "documents": [
+    "Une étude menée par le Centre de recherche sur la parentalité de l’Université de Toronto en juin dernier a révélé que la majorité des parents adoptent des approches plus bienveillantes envers leurs enfants qu’auparavant. Cette étude a examiné un échantillon représentatif de mille familles dans différentes régions du pays et a montré que les parents encouragent une communication ouverte avec leurs enfants et adoptent des approches moins autoritaires.",
+    "Un article d’opinion paru dans un magazine populaire en mars 2023 présente des témoignages de parents qui ont recours à des méthodes de discipline plus strictes, telles que des privations de liberté, des punitions corporelles et des critiques constantes. Certains parents estiment que ces approches sont nécessaires pour aider leurs enfants à développer leur responsabilité et leur discipline dans un monde de plus en plus compétitif. Cependant, de nombreux experts en éducation considèrent ces méthodes comme inappropriées et préconisent des approches plus positives et coopératives pour guider les enfants vers un comportement approprié."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 18,
+   "categorie": "Enfants & éducation parentale",
+   "id": 356,
+   "frequence": 1,
+   "theme": "Le contrôle parental sur Internet : pour ou contre ?",
+   "documents": [
+    "FRANCK : Lorsque ma fille a accidentellement vu du contenu inapproprié en ligne, j’ai immédiatement activé le contrôle parental. Cela l’a protégée des dangers en ligne et m’a rassuré en tant que parent. Depuis, elle navigue plus sereinement, et je peux souffler, sachant qu’elle est en sécurité.",
+    "NICOLAS : Mon fils s’est senti étouffé par le contrôle parental que j’avais installé. Il m’a avoué qu’il se sentait méfiant et limité. Au lieu de le protéger, cela a creusé un fossé entre nous. J’ai choisi l’éducation digitale et le dialogue plutôt que la restriction."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 22,
+   "categorie": "Technologie & médias",
+   "id": 235,
+   "frequence": 28,
+   "theme": "Les jeux vidéo : pour ou contre ?",
+   "documents": [
+    "Les enfants, jusqu’à l’âge de l’adolescence, jouent d’une manière régulière aux jeux vidéo et à force, ils peuvent développer des pensées négatives et des comportements agressifs. En effet, une étude récente, menée sur des enfants âgés de 9 à 18 ans jouant fréquemment aux jeux vidéo, a révélé que le fait de jouer à des jeux de violence augmente considérablement un comportement agressif. Et selon Diego Gentil, ce phénomène est inévitable quel que soit le degré de vigilance des parents !",
+    "On parle tout le temps des effets négatifs des jeux vidéo, mais ces derniers peuvent également avoir quelques avantages pour le fonctionnement du cerveau et pour la santé d’une manière générale. Si on prend, par exemple, leur rapport pour le cerveau, les jeux vidéo permettent d’améliorer plusieurs fonctions cognitives telles que l’amélioration de la concentration, de la création et de la capacité d’analyse. Ceci peut paraitre évident, dans la mesure où lorsqu’on y joue, on doit toujours trouver."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 22,
+   "categorie": "Technologie & médias",
+   "id": 246,
+   "frequence": 16,
+   "theme": "Rôle de la télévision dans l’éducation des enfants",
+   "documents": [
+    "La télévision est un outil de communication et de divertissement largement répandu dans notre société moderne. Son influence est incontestable, tant sur les individus que sur la culture en général. Elle permet de diffuser des informations, d’offrir des divertissements variés et de favoriser la diffusion de la culture. La télévision est présente dans de nombreux foyers et constitue une source d’information et de divertissement accessibles à tous. Grâce à sa portée et à sa capacité à toucher un large public, la télévision joue un rôle important dans la transmission des connaissances et la sensibilisation aux enjeux sociaux.",
+    "La télévision peut également présenter certains inconvénients. Les émissions télévisées peuvent parfois véhiculer des stéréotypes, des préjugés et des valeurs discutables. De plus, le temps passé devant la télévision peut réduire le temps consacré à d’autres activités plus enrichissantes, telles que la lecture, les interactions sociales ou la pratique d’un sport. Il est important de faire preuve de discernement et de réguler l’exposition à la télévision, en particulier pour les enfants, afin de préserver un équilibre sain entre les différentes formes d’apprentissage et de divertissement."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 22,
+   "categorie": "Technologie & médias",
+   "id": 236,
+   "frequence": 12,
+   "theme": "Les objets connectés",
+   "documents": [
+    "Les objets connectés facilitent notre vie quotidienne. Ce sont des objets ou des équipements pilotés à distance à l’aide d’un téléphone portable ou par Internet, comme le système de chauffage ou la fermeture des portes. De plus, avec une montre ou un bracelet connecté, toutes nos activités peuvent être analysées. Un logiciel va mesurer le nombre de nos pas pour nous inciter à faire davantage d’exercice. Un domaine où l’on comprend mieux leur utilité est celui de la surveillance de la santé. Certains objets agissent comme un carnet de santé, toujours prêts à vous rappeler un rendez-vous chez le médecin ou des médicaments à prendre.",
+    "Il y aurait 50 milliards d’objets connectés dans le monde : l’alarme, le téléviseur, la caméra de surveillance, les volets, le détecteur de fumée, etc. Face à cette évolution, la question de la sécurité se pose. En effet, un pirate informatique peut prendre le contrôle d’un objet connecté en quelques minutes. Ou encore, un cambrioleur pourrait vérifier grâce aux caméras de surveillance connectées d’une habitation si les occupants sont absents. Il est aussi possible d’entrer dans le système connecté d’une voiture et d’en prendre les commandes à distance."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 22,
+   "categorie": "Technologie & médias",
+   "id": 274,
+   "frequence": 12,
+   "theme": "La gratuité des musées : pour ou contre ?",
+   "documents": [
+    "La gratuité des musées peut entraîner une surfréquentation, ce qui nuit à la qualité de l’expérience des visiteurs. De plus, cela peut réduire les ressources financières des musées, affectant ainsi leur entretien et la préservation des œuvres. Un tarif réduit serait une meilleure solution pour rendre la culture accessible tout en soutenant les musées.",
+    "La gratuité des musées est une excellente initiative. Cela rend la culture accessible à tous, indépendamment de leur situation financière. J’ai pu visiter plusieurs musées gratuitement, ce qui m’a permis d’enrichir mes connaissances sans me soucier du coût. Pour moi, la gratuité des musées contribue à l’éducation du public et au partage du patrimoine culturel."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 22,
+   "categorie": "Technologie & médias",
+   "id": 296,
+   "frequence": 7,
+   "theme": "Les jeux vidéo ont-ils un impact sur notre comportement ?",
+   "documents": [
+    "Beaucoup de gens pensent encore que les jeux vidéo nous rendent bêtes. Pourtant, de nombreuses études prouvent le contraire.\nAinsi, selon une de ces études, les utilisateurs de jeux de course développeraient leur sens de l’orientation, leur mémoire et la précision de leurs mouvements. D’autres études montrent clairement une amélioration de la rapidité et de la concentration de tous les joueurs. Et c’est sans parler des jeux d’entraînement destinés aux personnes âgées pour consolider la mémoire et la vivacité d’esprit… Bref, c’est scientifique, le jeu vidéo rend plus intelligent !",
+    "Les jeux vidéo, sur console ou sur ordinateur, chez soi ou en salle, seul, avec des amis ou en ligne avec des inconnus, peuvent provoquer une dépendance chez certaines personnes. On parle d’addiction quand le jeu vidéo devient le principal (ou l’unique) centre d’intérêt, à la place d’autres activités (relationnelles, professionnelles, scolaires, loisirs, sport…). Cette dépendance est particulièrement préoccupante lors de l’adolescence, période importante où les jeux vidéo peuvent avoir un impact négatif sur les résultats scolaires."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 22,
+   "categorie": "Technologie & médias",
+   "id": 374,
+   "frequence": 3,
+   "theme": "Que pensez-vous des consultations médicales à distance ?",
+   "documents": [
+    "« Depuis que je peux consulter mon médecin à distance, mon quotidien est plus simple. Pour renouveler une ordonnance ou discuter de résultats d’analyses, je n’ai plus besoin de me déplacer ni de prendre une demi-journée de congé. C’est aussi une solution pratique pour les personnes qui vivent loin d’un cabinet médical. Lorsque la situation le permet, je trouve que ce service facilite vraiment l’accès aux soins. » Camille, 38 ans",
+    "« Je préfère les consultations en cabinet. À travers un écran, le médecin ne peut pas toujours examiner correctement son patient. Certaines personnes peuvent aussi avoir du mal à décrire leurs symptômes ou à utiliser les outils numériques. Enfin, je trouve que les échanges sont moins personnels à distance. Pour moi, la consultation médicale doit rester avant tout une rencontre en face à face. » Laurent, 56 ans"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 22,
+   "categorie": "Technologie & médias",
+   "id": 373,
+   "frequence": 2,
+   "theme": "Les outils électroniques (téléphone, ordinateur, tablette) : êtes-vous pour ou contre ?",
+   "documents": [
+    "Les outils électroniques sont très utiles dans notre vie quotidienne. Grâce au téléphone, à l’ordinateur et à la tablette, nous pouvons communiquer rapidement, faire des recherches et apprendre facilement. Ils aident aussi les étudiants à étudier en ligne et à accéder à plusieurs informations. De plus, ces outils permettent de gagner du temps et de faciliter le travail dans différents domaines.",
+    "Les outils électroniques présentent aussi des inconvénients. Leur utilisation excessive peut provoquer une dépendance et réduire la communication avec la famille et les amis. Ils peuvent également causer des problèmes de santé comme la fatigue des yeux ou le manque de sommeil. Enfin, les élèves passent parfois trop de temps sur les jeux ou les réseaux sociaux au lieu d’étudier."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 22,
+   "categorie": "Technologie & médias",
+   "id": 265,
+   "frequence": 1,
+   "theme": "L’art urbain : pour ou contre ?",
+   "documents": [
+    "Dans les grandes villes, il y a de plus en plus de peintures et de dessins sur les murs des maisons, des écoles et même des églises. Cet art urbain permet à la culture d’avoir une place dans l’espace public. Selon certains maires, il est important que les villes aident les artistes en leur proposant des espaces où ils sont autorisés à peindre. De plus, ces graffitis attirent les touristes qui peuvent participer à des visites thématiques sur cet art. Ils peuvent ainsi découvrir des lieux moins connus du grand public.",
+    "Certaines villes dépensent chaque année une somme d’argent importante pour lutter contre les peintures de rue. Ces dessins sur les murs, sur les bancs ou dans les stations de métro sont difficiles à enlever. Il est parfois nécessaire de faire appel à des équipes de nettoyage spécialisées. Pour certains habitants, ces peintures donnent une mauvaise image de leurs quartiers. Elles provoquent aussi la colère des propriétaires des murs qui sont parfois obligés de les nettoyer eux-mêmes. Cependant, malgré les interdictions des mairies et les amendes, les graffitis continuent d’apparaître sur les murs des villes."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 22,
+   "categorie": "Technologie & médias",
+   "id": 366,
+   "frequence": 1,
+   "theme": "Les objets connectés",
+   "documents": [
+    "Les objets connectés permettent de vérifier à travers un téléphone si un individu est en bonne santé tout en vérifiant ses battements de cœur et le nombre de pas qu’il effectue. Ils facilitent également le travail humain. Plus besoin d’un portier désormais, vous pouvez ouvrir un portail à domicile à l’aide des appareils connectés à votre téléphone portable. Il est également possible de faire surveiller son domicile à distance.",
+    "Certains affirment que les objets connectés peuvent être à l’origine des cambriolages et même des espionnages. Mais c’est surtout un grand inconvénient pour la vie privée des hommes."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 22,
+   "categorie": "Technologie & médias",
+   "id": 381,
+   "frequence": 1,
+   "theme": "Se passer de son téléphone portable quelques jours : pour ou contre ?",
+   "documents": [
+    "Document 1 : « Aujourd’hui, le téléphone portable occupe une place essentielle dans notre vie quotidienne. Il nous permet de communiquer facilement avec nos proches, de travailler, de nous informer et d’accéder rapidement à de nombreux services. Certaines personnes pensent qu’il faudrait réduire son utilisation ou même s’en priver pendant quelques jours. Mais pourquoi devrait-on se passer d’un outil aussi pratique et indispensable ? À mon avis, le téléphone nous facilite tellement la vie qu’il serait difficile d’imaginer notre quotidien sans lui. »",
+    "Document 2 : « De nos jours, nous passons énormément de temps sur nos téléphones portables, parfois sans même nous en rendre compte. Cette utilisation excessive peut provoquer du stress, de la fatigue mentale et des difficultés de concentration. Pourtant, il suffit de passer quelques jours sans téléphone pour découvrir les bienfaits de cette déconnexion. On se sent plus détendu, plus libre et moins préoccupé par les notifications. Cette expérience permet également de profiter davantage du moment présent et de retrouver une certaine tranquillité. »"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 23,
+   "categorie": "Jeunesse & emploi",
+   "id": 253,
+   "frequence": 8,
+   "theme": "Le travail des étudiants pendant les vacances : pour ou contre ?",
+   "documents": [
+    "Opinion 1 : Alexandre, un conseiller d’orientation\n« Je suis fermement pour le travail des jeunes pendant les vacances. C’est une excellente occasion d’acquérir des compétences pratiques, d’apprendre à travailler en équipe et de découvrir différentes industries. Les jeunes peuvent gagner de l’argent qu’ils peuvent économiser pour l’avenir ou utiliser pour financer des activités ou des loisirs. De plus, le fait d’avoir une expérience de travail sur leur CV peut leur donner un avantage lorsqu’ils postulent pour des emplois ou des stages à l’avenir. Les vacances d’été sont longues et il y a amplement de temps pour se reposer et travailler. »",
+    "Opinion 2 : Élise, une psychologue pour adolescents\n« Je suis contre l’idée que les jeunes doivent travailler pendant leurs vacances. Les adolescents sont déjà sous une énorme pression pendant l’année scolaire avec les études, les examens et les activités parascolaires. Les vacances doivent être une période pour eux de se détendre, de se décompresser et de poursuivre des intérêts personnels. Les forcer à travailler pourrait contribuer au stress et à l’épuisement. Il est également important pour les jeunes de disposer de temps non structuré pour explorer leur créativité, passer du temps avec leurs amis et leur famille, et tout simplement être des enfants. Le travail peut attendre. »"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 23,
+   "categorie": "Jeunesse & emploi",
+   "id": 338,
+   "frequence": 7,
+   "theme": "Vivre chez ses parents, pour ou contre ?",
+   "documents": [
+    "Les avantages penser à l’avenir, avoir les vêtements propres être en confort surtout que les argents n’est pas tjrs suffisante, Vivre avec ces parents pendant la période des études permet aux jeunes d’économiser les frais de logement, des plats faits maison et une certaine stabilité psychique, teste les adolescents qui vivent avec leurs parents lui permettent d’économiser son argent pour des projets de vie (il paye pas ni le loyer ni la nourriture) (pour ne pas payer le loyer qui coûte chers, le ménage est fait, les vêtements est propres)… favorise que les jeunes vivent avec leurs parents avec le témoin de deux jeunes, la jeune fille disait que le Loyer est très chère et étudier loin de chez soi revient plus chère, Le deuxième jeune trouve que vivre avec ses parents est plus bénéfique pour lui par exemple : la bouffe est bonne, vêtements toujours propres et y a pas de place pour la solitude.",
+    "Les inconvénients manque de liberté, Vivre seuls leur permet d’être indépendant, les adolescents qui vivent Avec leurs parents s’ennuient car leurs parents décident à leur place et se sont toujours de pondant des parents […] un avis d’un certain monsieur qui à 25 et il a perdu son job, donc il était dans l’obligation de rentrer vivre avec ces parents, et maintenant il a perdu son espace d’intimitée … contre la vie des jeunes avec leurs parent, un témoignage d’un jeune qui considère revenir chez ces parents c’est avoir revenir en arrières."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 23,
+   "categorie": "Jeunesse & emploi",
+   "id": 280,
+   "frequence": 6,
+   "theme": "L’emploi des jeunes : diplôme ou expérience ?",
+   "documents": [
+    "De nombreux jeunes diplômés de l’université se retrouvent au chômage. La reconnaissance des formations universitaires sur le marché du travail soulève des questions. En effet, les jeunes rencontrent souvent des difficultés pour trouver un emploi : les recruteurs leur reprochent d’avoir trop de diplômes et pas assez d’expérience, ou bien leur jeunesse constitue un obstacle. Plus de 60 % des jeunes diplômés n’ont toujours pas trouvé de travail un an après la fin de leurs études. Dans ce contexte, il semble urgent de revaloriser les diplômes et de favoriser l’emploi et la croissance.",
+    "On entend souvent parler de célèbres chefs d’entreprise qui ont réussi sans aller à l’université. L’exemple de ces personnalités riches et admirées pourrait laisser croire qu’il suffit d’être brillant pour diriger une entreprise. Certains dirigeants estiment même que les études universitaires peuvent être un frein. Selon eux, l’université enseigne le conformisme et limite la créativité en incitant les étudiants à suivre des parcours classiques. Pour les futurs créateurs d’entreprise, rien ne vaudrait l’autoformation et l’expérience, sans l’aide d’aucune structure académique."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 23,
+   "categorie": "Jeunesse & emploi",
+   "id": 367,
+   "frequence": 3,
+   "theme": "Le travail des jeunes pendant les vacances",
+   "documents": [
+    "« Les vacances sont le moment où les jeunes se détendent après plusieurs mois à l’université. Ils voyagent et profitent des beaux jours. Mais certains étudiants ne prennent pas de vacances et décident de travailler : ils gardent des enfants, servent dans des restaurants ou ramassent des fruits, par exemple. Même si le travail saisonnier présente beaucoup d’avantages, il prive en quelque sorte les jeunes de leur temps libre : ils n’ont pas le temps de se reposer, d’avoir des loisirs et de passer du temps avec leurs proches. De plus, ces emplois d’été sont parfois mal payés, fatigants ou ennuyeux. »",
+    "« Pourquoi un grand nombre d’étudiants travaillent-ils pendant les vacances ? Ils font ce choix parce que cette expérience est un premier pas dans le monde professionnel : ils apprennent à se responsabiliser tout en découvrant un métier. Recevoir un salaire est aussi une source de motivation. Travailler pendant les vacances permet à certains d’être indépendants financièrement des parents : ils vont utiliser cet argent pour voyager ou se faire plaisir. Pour d’autres, il s’agit d’une nécessité : ils travaillent l’été pour payer leurs études ou leur loyer d’étudiant. »"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 23,
+   "categorie": "Jeunesse & emploi",
+   "id": 290,
+   "frequence": 2,
+   "theme": "L’emploi des jeunes : diplôme ou expérience ?",
+   "documents": [
+    "Selon un article publié dans une revue économique, le diplôme joue un rôle crucial dans l’employabilité des jeunes. Une analyse de données du marché du travail a permis de conclure que les jeunes diplômés ont de meilleures perspectives d’emploi, des opportunités de carrière plus intéressantes et des salaires plus élevés que les jeunes sans diplôme.",
+    "Un rapport publié par un institut de recherche en politique publique suggère que l’expérience professionnelle est plus importante que le diplôme pour l’emploi des jeunes. Des entretiens avec des employeurs et de jeunes travailleurs ont permis de conclure que l’expérience professionnelle réelle est souvent considérée comme un facteur clé dans l’embauche et la progression de carrière des jeunes."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 25,
+   "categorie": "Commerce & consommation",
+   "id": 245,
+   "frequence": 11,
+   "theme": "Les publicités, pour ou contre ?",
+   "documents": [
+    "Certaines personnes trouvent la publicité ennuyeuse, mais, à mon avis, elle est indispensable pour le commerce et les entreprises. Grâce à la publicité, on fait connaître un produit ou un service. Et puis, parfois, elles sont drôles ! J’aime bien les écouter quand je suis en voiture. Cela me permet aussi d’être informé des nouveautés et des promotions. Personnellement, j’adore comparer les articles : je peux ainsi faire beaucoup d’économies sur mes achats. Enfin, beaucoup de personnes jouent à des jeux gratuits sur leur téléphone : sans publicité, ces jeux seraient tous payants. Quentin, 28 ans",
+    "La publicité est présente partout dans notre vie de tous les jours : journaux, radios, télévision, téléphone, Internet… Par exemple, sur certaines chaînes de télévision, les émissions sont coupées par la publicité et c’est agaçant. Puis, recevoir des dizaines de kilos de papier de publicité par an dans la boîte aux lettres, ce n’est pas très respectueux de l’environnement ! Je pense qu’il est nécessaire de faire voter une loi pour réduire les publicités par courrier et à la télévision. Si la publicité était plus discrète, elle serait plus appréciée. Estelle, 35 ans"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 25,
+   "categorie": "Commerce & consommation",
+   "id": 251,
+   "frequence": 9,
+   "theme": "Faut-il faire ses courses dans des petits magasins ou dans des supermarchés ?",
+   "documents": [
+    "Le supermarché est très pratique ; on y trouve une grande variété de produits, tous à portée de main. Vous pouvez garer votre voiture dans le parking et faire le tour des rayons pour acheter tout ce dont vous avez besoin : fruits, légumes, fromages, viandes, boissons… De plus, les supermarchés offrent plusieurs marques pour un même produit, tout en proposant régulièrement des promotions et des remises.",
+    "ASSOCIATION POUR LA SAUVEGARDE DES PETITS COMMERCES\nLe défi « Février sans supermarché » a été créé pour limiter la superpuissance des supermarchés et, par conséquent, permettre aux petits commerces de survivre et de réaliser des chiffres d’affaires plus conséquents. Ce défi consiste à boycotter les supermarchés pendant une durée d’un mois, en faisant toutes ses courses dans les épiceries de quartier. Le client aura tout à gagner : il bénéficiera non seulement de produits frais de meilleure qualité, mais aura également l’opportunité de papoter avec les voisins."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 25,
+   "categorie": "Commerce & consommation",
+   "id": 341,
+   "frequence": 5,
+   "theme": "Les achats en ligne : pour ou contre ?",
+   "documents": [
+    "Les achats en ligne ont des avantages comme gagner de temps consommateurs les et de trouvent l’argent. les facilement, disponibilité 24/24, produits provenant de tout le monde etc.",
+    "Les magazines nous donne la possibilité d’avoir un contact humain et relation avec les vendeurs + possibilité de voir et de toucher ce qu’on veut … les consommateurs favorisent l’achat traditionnel, visiter des magasins le permette d’échanger des achats insatisfaisants et de se se communiquer avec les vendeurs."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 25,
+   "categorie": "Commerce & consommation",
+   "id": 369,
+   "frequence": 4,
+   "theme": "Location de courte durée : pour ou contre ?",
+   "documents": [
+    "De plus en plus de gens louent leur logement ou une chambre à des voyageurs, pour gagner un revenu supplémentaire ou pour rencontrer de nouvelles personnes. Ce système, basé sur la confiance, permet aux visiteurs de se loger en payant moins cher que dans un hôtel. De plus, si le propriétaire est d’accord, ils peuvent même utiliser la cuisine et éviter d’aller au restaurant ! La personne qui les accueille peut leur servir de guide et les conseiller sur les visites à faire. C’est un échange précieux pour tout le monde !",
+    "L’année dernière, j’ai loué mon appartement à un couple de touristes pour leurs vacances d’une semaine à Marseille. C’était une très mauvaise expérience qui m’a fait changer d’avis sur ce mode de location ! Ils sont arrivés en retard et j’ai dû les attendre pour leur donner la clé. Ils ont fait beaucoup de bruit et dérangé mes\nvoisins. En plus, ils ont quitté mon appartement sans faire la vaisselle et en laissant leurs déchets. J’ai passé trois heures à nettoyer.\nJulien, 38 ans"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 24,
+   "categorie": "Animaux",
+   "id": 260,
+   "frequence": 15,
+   "theme": "La chasse aux animaux : pour ou contre ?",
+   "documents": [
+    "“Je suis de ceux qui n’arrivent pas à comprendre comment l’on peut prendre du plaisir à tuer des animaux. Je suis de ceux qui n’arrivent pas à comprendre comment on peut prétendre aimer la nature alors qu’on la détruit.” Gala, 29 ans",
+    "“Les gens chassent pour différentes raisons : la subsistance, le commerce, la conservation et l’aménagement de la faune, la protection de la propriété, l’exercice, le loisir et le prestige.” David, journaliste de la FRM"
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 24,
+   "categorie": "Animaux",
+   "id": 334,
+   "frequence": 9,
+   "theme": "Les parcs zoologiques : pour ou contre ?",
+   "documents": [
+    "Le texte affirme que les zoos ont beaucoup d’avantages, même pour les animaux en voie de disparition, les animaux sont bien soignés dans les zoos. Les études montrent que le nombre de reproductions a augmenté grâce aux zoos et ils peuvent sauver la vie des animaux.",
+    "Le texte a montré qu’il ne faut pas mettre les animaux sauvages dans les zoos parce que ce n’est pas leur environnement. C’est une prison pour eux. On trouve des ours polaires dans un zoo dont la température est de 15 degrés. Les animaux ont besoin de la nature et de la liberté."
+   ]
+  },
+  {
+   "tache": 3,
+   "categorie_id": 24,
+   "categorie": "Animaux",
+   "id": 361,
+   "frequence": 2,
+   "theme": "Les animaux de compagnie dans les locations de courte durée : pour ou contre ?",
+   "documents": [
+    "La question des animaux de compagnie dans les locations de courte durée suscite souvent des débats. Certains propriétaires sont ouverts à accueillir des animaux, tandis que d’autres les interdisent. Pour les amoureux des animaux, il est crucial de trouver des logements qui acceptent les animaux de compagnie, car ils considèrent leurs compagnons à fourrure comme des membres de leur famille. Ces voyageurs ont besoin de logements où leurs animaux peuvent se sentir à l’aise et bienvenus, avec des espaces extérieurs appropriés pour les promenades et les jeux.",
+    "La présence d’animaux de compagnie dans les locations de courte durée peut également présenter des défis pour les propriétaires et les autres voyageurs. Certains animaux peuvent être bruyants, causer des dégâts ou provoquer des allergies chez certaines personnes. En raison de ces préoccupations, de nombreux propriétaires préfèrent interdire les animaux de compagnie dans leurs logements. Cela peut limiter les options pour les voyageurs qui souhaitent emmener leurs animaux avec eux. Cependant, il existe également des logements de courte durée spécialement conçus pour les animaux de compagnie, offrant des équipements adaptés tels que des litières, des jouets et des espaces dédiés pour les animaux. Ces logements sont souvent très demandés par les voyageurs qui veulent profiter de leurs vacances en compagnie de leurs animaux bien-aimés."
+   ]
+  }
+ ]
+}

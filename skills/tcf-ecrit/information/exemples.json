@@ -1,0 +1,285 @@
+{
+ "meta": {
+  "avertissement": "Grilles et copies rédigées pour ce skill à partir des critères publics du TCF. Ce ne sont pas des copies officielles ni des notes officielles : les copies corrigées par France Éducation international ne sont pas publiées.",
+  "usage": "Étalonnage : lire la grille et les trois copies de la tâche avant de noter une nouvelle copie ou d'écrire une nouvelle grille.",
+  "criteres_sur_20": [
+   "tache",
+   "coherence",
+   "sociolinguistique",
+   "lexique",
+   "grammaire"
+  ],
+  "sujets": "Chaque exemple cite la clé de son sujet (tache:id). Le texte du sujet se lit dans la banque, par scripts/exemples.py."
+ },
+ "exemples": [
+  {
+   "tache": 1,
+   "sujet_cle": "1:284",
+   "grille": {
+    "type_de_texte": "courriel amical collectif",
+    "destinataire": "des amis (pluriel) : « vous » collectif, ton familier ou courant",
+    "but": "inviter et informer",
+    "contenu_attendu": [
+     "annonce de l'anniversaire et invitation explicite",
+     "lieu : nom ou situation du restaurant",
+     "date et heure",
+     "menu",
+     "prix ou participation",
+     "demande de réponse, idéalement avec une date limite"
+    ],
+    "forme_attendue": [
+     "formule d'appel et formule finale amicales",
+     "phrases rédigées (pas une liste)",
+     "présent et futur"
+    ],
+    "pieges": [
+     "formules du courrier formel (« Madame, Monsieur », « Cordialement »)",
+     "oubli de la demande de réponse",
+     "informations données en liste sans phrases",
+     "dépassement de 120 mots"
+    ],
+    "ce_qui_distingue_les_niveaux": {
+     "NCLC 5-6": "informations présentes mais vagues ; phrases simples ; erreurs fréquentes",
+     "NCLC 7-8": "toutes les informations avec détails utiles ; paragraphes ; phrases complexes correctes",
+     "NCLC 9-10+": "ton personnel, lexique idiomatique, syntaxe variée, aucune erreur"
+    }
+   },
+   "copies": [
+    {
+     "niveau_nclc": 5,
+     "note_sur_20": 6,
+     "criteres": {
+      "tache": 7,
+      "coherence": 6,
+      "sociolinguistique": 5,
+      "lexique": 6,
+      "grammaire": 5
+     },
+     "mots": 86,
+     "texte": "Bonjour mes amis,\nJe vous écris pour mon anniversaire. Je vais avoir 30 ans le samedi prochain et je veux faire une fête à un restaurant. Le restaurant est italien et il est à côté de la gare. La fête va commencer à 19 heure. Nous allons manger des pizza et je suis commandé un gâteau. Le prix est 25 dollars pour chaque personnes. Après le dîner, on peut aller danser si vous voulez. Est-ce que vous pouvez venir ? Répondez-moi vite, s'il vous plaît.\nCordialement,\nSam",
+     "commentaire": "L'essentiel est transmis, mais le lieu reste vague (pas de nom ni d'adresse), le menu est à peine décrit et la demande de réponse n'a pas de date. Phrases simples juxtaposées. Erreurs dans la plupart des phrases, sens toujours clair. « Cordialement » ne convient pas entre amis.",
+     "erreurs_typiques": [
+      "le samedi prochain → samedi prochain",
+      "à un restaurant → dans un restaurant",
+      "19 heure → 19 heures",
+      "des pizza → des pizzas",
+      "je suis commandé → j'ai commandé (auxiliaire)",
+      "est 25 dollars → est de 25 dollars",
+      "pour chaque personnes → par personne",
+      "Cordialement → À samedi / Bises (registre)"
+     ]
+    },
+    {
+     "niveau_nclc": 7,
+     "note_sur_20": 10,
+     "criteres": {
+      "tache": 11,
+      "coherence": 10,
+      "sociolinguistique": 11,
+      "lexique": 10,
+      "grammaire": 10
+     },
+     "mots": 104,
+     "texte": "Salut à tous,\nJ'ai une bonne nouvelle : je fête mes trente ans samedi 14 juin et j'aimerais beaucoup que vous soyez là ! J'ai réservé une grande table au restaurant « Chez Lucia », 12 rue de la Gare, à partir de 19 h 30.\nLe menu comprend une entrée, un plat et un dessert pour 30 dollars par personne, boissons comprises. Il y a aussi des plats végétariens, donc tout le monde trouvera quelque chose à son goût. Après le repas, ceux qui le veulent pourront aller danser.\nPouvez-vous me répondre avant mercredi ? Je dois confirmer le nombre de personnes au restaurant.\nÀ samedi, j'espère !\nSam",
+     "commentaire": "Tous les points de la consigne sont traités avec des détails utiles (adresse, heure, prix, option végétarienne, date limite de réponse). Paragraphes clairs, registre amical constant. Phrases complexes correctes (subjonctif après « j'aimerais que », relative « ceux qui »). Lexique adapté mais courant.",
+     "erreurs_typiques": []
+    },
+    {
+     "niveau_nclc": 10,
+     "note_sur_20": 16,
+     "criteres": {
+      "tache": 16,
+      "coherence": 16,
+      "sociolinguistique": 17,
+      "lexique": 16,
+      "grammaire": 17
+     },
+     "mots": 112,
+     "texte": "Chers amis,\nTrente ans, ça ne se fête qu'une fois : je compte donc sur vous samedi 14 juin pour marquer le coup comme il se doit ! J'ai jeté mon dévolu sur « Chez Lucia », ce petit restaurant italien niché derrière la gare (12, rue de la Gare), où une table nous attendra dès 19 h 30.\nAu programme : un menu complet à 30 dollars, boissons comprises, avec une option végétarienne pour qui le souhaite. Quant aux plus courageux, ils pourront prolonger la soirée sur la piste de danse voisine.\nLe restaurant me réclamant un nombre définitif de convives, pourriez-vous me dire d'ici mercredi si je peux compter sur vous ?\nJe vous embrasse,\nSam",
+     "commentaire": "Même contenu que la copie NCLC 7, mais ton personnel et efficace, lexique idiomatique (« marquer le coup », « jeter son dévolu »), syntaxe variée (proposition participiale, relative avec « où », mise en relief). Aucune erreur. Sur une tâche 1, c'est le maximum que la tâche permet de démontrer.",
+     "erreurs_typiques": []
+    }
+   ]
+  },
+  {
+   "tache": 2,
+   "sujet_cle": "2:276",
+   "grille": {
+    "type_de_texte": "article de blog (ou message de forum)",
+    "destinataire": "des lecteurs (pluriel)",
+    "but": "raconter une expérience vécue et la commenter",
+    "contenu_attendu": [
+     "contexte : quelle langue, quand, pourquoi",
+     "déroulement : méthodes, étapes",
+     "au moins une difficulté et la manière de la surmonter",
+     "bilan ou sentiment personnel",
+     "opinion, leçon ou conseil aux lecteurs"
+    ],
+    "forme_attendue": [
+     "titre souhaitable",
+     "récit au passé (passé composé, imparfait, plus-que-parfait)",
+     "ordre chronologique et paragraphes",
+     "adresse aux lecteurs"
+    ],
+    "pieges": [
+     "texte entièrement au présent",
+     "liste de conseils sans récit",
+     "récit sans aucun commentaire personnel",
+     "dépassement de 150 mots"
+    ],
+    "ce_qui_distingue_les_niveaux": {
+     "NCLC 5-6": "récit linéaire mince ; temps du passé instables ; opinion banale",
+     "NCLC 7-8": "récit complet et structuré ; passé composé et imparfait distingués ; bilan clair",
+     "NCLC 9-10+": "récit dense avec chute ; hypothèse au passé, relatives composées ; lexique imagé"
+    }
+   },
+   "copies": [
+    {
+     "niveau_nclc": 5,
+     "note_sur_20": 6,
+     "criteres": {
+      "tache": 7,
+      "coherence": 6,
+      "sociolinguistique": 7,
+      "lexique": 6,
+      "grammaire": 5
+     },
+     "mots": 135,
+     "texte": "Mon expérience avec l'anglais\nBonjour à tous,\nAujourd'hui je veux raconter comment j'ai appris l'anglais. J'ai commencé il y a cinq ans, quand j'étais à l'université. Au début, c'était très difficile pour moi parce que je comprenais rien quand les gens parlent vite. J'ai pris des cours deux fois par semaine et j'ai regardé beaucoup des films avec les sous-titres. Mon professeur était gentil et il m'a aidé beaucoup. Après un an, j'ai allé à Londres pour trois mois. Là-bas, j'ai dû de parler avec les personnes tous les jours et j'ai fait beaucoup de progrès. J'ai aussi rencontré des amis qui sont encore mes amis maintenant. Je pense que apprendre une langue est difficile mais c'est une bonne expérience. Je vous conseille de voyager et de parler sans avoir peur.\nMerci de me lire !",
+     "commentaire": "Le récit existe et suit l'ordre chronologique, avec un bilan et un conseil. Développement mince : peu de détails, opinion banale. Connecteurs simples. Les temps du passé sont tentés, mais l'auxiliaire, la négation, la concordance et la place de l'adverbe sont instables.",
+     "erreurs_typiques": [
+      "je comprenais rien → je ne comprenais rien",
+      "quand les gens parlent → parlaient (concordance)",
+      "beaucoup des films → beaucoup de films",
+      "il m'a aidé beaucoup → il m'a beaucoup aidé",
+      "j'ai allé → je suis allé (auxiliaire)",
+      "pour trois mois → pendant trois mois",
+      "j'ai dû de parler → j'ai dû parler",
+      "que apprendre → qu'apprendre"
+     ]
+    },
+    {
+     "niveau_nclc": 7,
+     "note_sur_20": 11,
+     "criteres": {
+      "tache": 11,
+      "coherence": 11,
+      "sociolinguistique": 11,
+      "lexique": 10,
+      "grammaire": 10
+     },
+     "mots": 136,
+     "texte": "Comment j'ai enfin appris l'espagnol\nBonjour à tous,\nAujourd'hui, j'aimerais vous raconter mon apprentissage de l'espagnol. Tout a commencé il y a trois ans, lorsque mon entreprise m'a proposé un poste à Madrid. Je ne parlais pas un mot d'espagnol, alors je me suis inscrit à des cours du soir.\nLes premiers mois ont été décourageants : je comprenais mes professeurs, mais dès que quelqu'un parlait vite, j'étais perdu. J'ai donc décidé de changer de méthode. J'ai regardé des séries en version originale et, surtout, j'ai trouvé un partenaire de conversation avec qui je discutais chaque semaine.\nGrâce à lui, j'ai pris confiance en moi. Quand je suis arrivé à Madrid, je pouvais déjà me débrouiller au quotidien.\nJe retiens qu'il ne faut pas avoir peur de faire des erreurs. Et vous, comment avez-vous appris une langue ?",
+     "commentaire": "Récit complet (contexte, difficulté, solution, résultat) suivi d'un bilan et d'une adresse aux lecteurs. Titre, paragraphes, connecteurs logiques. Passé composé et imparfait bien distingués, relative « avec qui ». Lexique correct sans recherche particulière.",
+     "erreurs_typiques": []
+    },
+    {
+     "niveau_nclc": 10,
+     "note_sur_20": 17,
+     "criteres": {
+      "tache": 17,
+      "coherence": 17,
+      "sociolinguistique": 16,
+      "lexique": 17,
+      "grammaire": 17
+     },
+     "mots": 140,
+     "texte": "Apprendre le japonais à trente ans : chronique d'une obstination\nChers lecteurs,\nSi l'on m'avait dit, il y a quatre ans, que je lirais un jour des romans en japonais, j'aurais éclaté de rire. À l'époque, je venais de m'inscrire à un cours du soir, plus par curiosité que par conviction.\nLes débuts ont été rudes : trois systèmes d'écriture à apprivoiser, une grammaire qui bousculait tous mes repères, et cette impression tenace de piétiner. Faute de résultats, j'ai failli abandonner. C'est une rencontre qui a tout changé : une retraitée de Kyoto, avec laquelle j'échangeais chaque dimanche, m'a redonné le goût d'apprendre en me faisant découvrir sa langue autrement que dans les manuels.\nAvec le recul, je mesure que la régularité compte bien davantage que le talent. Quiconque hésite à se lancer devrait s'en souvenir : une langue ne s'apprend pas, elle s'apprivoise.",
+     "commentaire": "Récit dense et personnel, avec une chute. Hypothèse au passé (si + plus-que-parfait, conditionnel passé), relative composée (« avec laquelle »), gérondif, mise en relief (« c'est… qui »), « faute de », « quiconque ». Lexique précis et imagé. Aucune erreur.",
+     "erreurs_typiques": []
+    }
+   ]
+  },
+  {
+   "tache": 3,
+   "sujet_cle": "3:261",
+   "grille": {
+    "type_de_texte": "texte en deux parties pour un site ou un journal",
+    "destinataire": "des lecteurs",
+    "but": "présenter deux opinions, puis prendre position",
+    "contenu_attendu": [
+     "partie 1 : l'opinion favorable (variété, hygiène, liberté de choix), reformulée",
+     "partie 1 : l'opinion défavorable (santé, calories, déchets plastiques), reformulée",
+     "partie 1 : aucune opinion personnelle",
+     "partie 2 : position personnelle explicite",
+     "partie 2 : au moins deux arguments, dont un exemple",
+     "partie 2 : concession ou nuance à partir de NCLC 7"
+    ],
+    "forme_attendue": [
+     "deux parties visibles (40-60 mots, puis 80-120 mots environ)",
+     "titre possible",
+     "registre courant à soutenu",
+     "verbes introducteurs variés pour rapporter les opinions"
+    ],
+    "pieges": [
+     "phrases recopiées des documents (risque « A1 non atteint »)",
+     "avis personnel dans la partie 1",
+     "une seule opinion présentée",
+     "partie 1 plus longue que la partie 2",
+     "dépassement de 180 mots"
+    ],
+    "ce_qui_distingue_les_niveaux": {
+     "NCLC 5-6": "« le document dit que » ; reformulation proche de l'original ; un seul argument",
+     "NCLC 7-8": "synthèse neutre et reformulée ; concession ; deux arguments et un exemple",
+     "NCLC 9-10+": "synthèse distanciée ; discussion d'un argument adverse ; lexique abstrait"
+    }
+   },
+   "copies": [
+    {
+     "niveau_nclc": 5,
+     "note_sur_20": 6,
+     "criteres": {
+      "tache": 7,
+      "coherence": 6,
+      "sociolinguistique": 7,
+      "lexique": 6,
+      "grammaire": 5
+     },
+     "mots": 142,
+     "texte": "Le fast-food : bon ou mauvais ?\nLe premier document dit que les restaurants rapides sont bien parce que ils proposent beaucoup des plats et ils respectent l'hygiène. Aussi, les clients peuvent choisir leur menu. Le deuxième document dit que manger dans le fast-food est dangereux pour la santé car il y a trop de calories, et aussi il y a beaucoup de plastique qui est mauvais pour l'environnement.\n\nÀ mon avis, je suis d'accord avec le deuxième document. Quand j'étais étudiant, j'ai mangé au fast-food presque tous les jours parce que c'était pas cher et rapide. Mais j'ai grossi beaucoup et j'étais toujours fatigué. Maintenant je cuisine chez moi et je me sens plus bien. Je pense que les gens doivent manger au fast-food seulement une fois par mois. En conclusion, le fast-food est pratique mais il faut faire attention pour la santé.",
+     "commentaire": "Les deux parties existent et les deux opinions sont rapportées, mais la reformulation reste très proche des documents et se limite à « le document dit que ». La position repose sur un seul exemple personnel, sans concession, et la seconde partie est un peu courte (moins de 80 mots). Erreurs fréquentes de base ; le sens reste clair.",
+     "erreurs_typiques": [
+      "parce que ils → parce qu'ils",
+      "beaucoup des plats → beaucoup de plats",
+      "dans le fast-food → au fast-food",
+      "j'ai mangé presque tous les jours → je mangeais (habitude passée)",
+      "c'était pas cher → ce n'était pas cher",
+      "j'ai grossi beaucoup → j'ai beaucoup grossi",
+      "plus bien → mieux",
+      "attention pour → attention à"
+     ]
+    },
+    {
+     "niveau_nclc": 7,
+     "note_sur_20": 11,
+     "criteres": {
+      "tache": 11,
+      "coherence": 11,
+      "sociolinguistique": 10,
+      "lexique": 10,
+      "grammaire": 11
+     },
+     "mots": 160,
+     "texte": "La restauration rapide : pratique, mais à quel prix ?\nLes deux documents présentent des avis opposés. D'après le premier, les restaurants rapides offrent des repas variés et équilibrés, préparés dans de bonnes conditions d'hygiène, et laissent chacun libre de composer son menu. Le second affirme au contraire que cette alimentation, trop calorique, met la santé en danger et que ses emballages en plastique polluent l'environnement.\n\nPour ma part, je partage plutôt le second point de vue. Certes, la restauration rapide rend service quand on manque de temps, et certaines enseignes proposent maintenant des salades. Cependant, la plupart des clients choisissent quand même des frites et des boissons sucrées. Lorsque je travaillais de nuit, j'en mangeais plusieurs fois par semaine et ma santé en a souffert. De plus, il suffit de regarder les poubelles autour de ces restaurants pour comprendre le problème des déchets. Je pense donc qu'il vaut mieux y aller de temps en temps et cuisiner le plus souvent possible.",
+     "commentaire": "Synthèse neutre et reformulée des deux opinions, puis position claire avec concession (« certes… cependant »), deux arguments et un exemple. Parties équilibrées. Connecteurs logiques variés, pronoms « en » et « y » corrects. Lexique adapté, encore peu abstrait.",
+     "erreurs_typiques": []
+    },
+    {
+     "niveau_nclc": 10,
+     "note_sur_20": 17,
+     "criteres": {
+      "tache": 17,
+      "coherence": 17,
+      "sociolinguistique": 17,
+      "lexique": 17,
+      "grammaire": 17
+     },
+     "mots": 156,
+     "texte": "Restauration rapide : la liberté de mal manger ?\nDeux lectures s'affrontent. Pour les uns, les enseignes de restauration rapide auraient fait leur mue : cartes diversifiées, hygiène irréprochable, client rendu responsable de ce qu'il met sur son plateau. Pour les autres, rien n'a changé sur le fond : des repas hypercaloriques, néfastes pour l'organisme, servis dans une débauche d'emballages dont la planète se passerait volontiers.\n\nIl me semble que le premier argument, pour séduisant qu'il soit, passe à côté de l'essentiel. Que l'on puisse désormais commander une salade ne change rien au fait que tout, du prix aux affiches, pousse à choisir le menu le plus gras. Parler de « responsabilisation » revient alors à faire porter au consommateur un choix largement orienté. J'en ai fait l'expérience : étudiant, j'entrais plein de bonnes résolutions et ressortais invariablement un hamburger à la main. Sans diaboliser un repas pris sur le pouce, je crois donc qu'il appartient aux pouvoirs publics d'encadrer davantage ces enseignes.",
+     "commentaire": "Synthèse entièrement reformulée, distanciée par le conditionnel (« auraient fait »), sans un mot repris des documents. Position nuancée qui discute un argument adverse au lieu de l'écarter. Concession soutenue (« pour séduisant qu'il soit »), subjonctif en tête de phrase, « dont », lexique abstrait et idiomatique. Aucune erreur.",
+     "erreurs_typiques": []
+    }
+   ]
+  }
+ ]
+}
